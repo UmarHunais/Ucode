@@ -535,6 +535,137 @@ html.dark .moon-icon {
   color: var(--lime);
 }
 
+/* ==================================================================== */
+/* Verified Performance & Implementation Metrics Block                  */
+/* ==================================================================== */
+.perf-metrics-box {
+  margin-top: 22px;
+  padding: 20px 22px;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: var(--bg-soft);
+}
+.perf-metrics-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.perf-metrics-title {
+  font-family: "Space Grotesk", Inter, sans-serif;
+  font-size: 0.88rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--forest);
+}
+html.dark .perf-metrics-title {
+  color: var(--lime);
+}
+.perf-metrics-date {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+.perf-lighthouse-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.perf-device-card {
+  padding: 14px 16px;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  background: var(--white);
+}
+html.dark .perf-device-card {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+.perf-device-label {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--dark);
+  margin-bottom: 10px;
+}
+.perf-scores-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+.perf-score-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.perf-score-val {
+  font-family: "Space Grotesk", Inter, sans-serif;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--forest);
+  line-height: 1.1;
+}
+html.dark .perf-score-val {
+  color: var(--lime);
+}
+.perf-score-name {
+  font-size: 0.74rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+.perf-scope-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.perf-scope-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(6, 59, 45, 0.07);
+  border: 1px solid rgba(6, 59, 45, 0.14);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--dark);
+}
+.perf-scope-pill strong {
+  color: var(--forest);
+  font-weight: 800;
+}
+html.dark .perf-scope-pill {
+  background: rgba(184, 240, 0, 0.08);
+  border-color: rgba(184, 240, 0, 0.22);
+  color: var(--dark);
+}
+html.dark .perf-scope-pill strong {
+  color: var(--lime);
+}
+.perf-disclaimer {
+  font-size: 0.76rem;
+  line-height: 1.45;
+  color: var(--muted);
+  margin: 0;
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+}
+@media (max-width: 640px) {
+  .perf-lighthouse-grid {
+    grid-template-columns: 1fr;
+  }
+  .perf-metrics-box {
+    padding: 16px;
+  }
+}
+
 .split {
   display: grid;
   grid-template-columns: .95fr 1.05fr;

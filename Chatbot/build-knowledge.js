@@ -20,6 +20,7 @@ const PAGE_SPECS = [
   { file: 'privacy.html', url: `${BASE_URL}/privacy.html`, title: 'Privacy Policy | UCODE', category: 'policy' },
   { file: 'terms.html', url: `${BASE_URL}/terms.html`, title: 'Terms & Conditions | UCODE Web & Digital Agency', category: 'policy' },
   { file: 'blog.html', url: `${BASE_URL}/blog.html`, title: 'UCODE Blog & Digital Insights', category: 'blog_index' },
+  { file: 'blog/sip-and-play-case-study.html', url: `${BASE_URL}/blog/sip-and-play-case-study.html`, title: 'Sip & Play Case Study: Commercial Kitchen & B2B Website Development | UCODE', category: 'case_study' },
   { file: 'blog/natures-treasure-case-study.html', url: `${BASE_URL}/blog/natures-treasure-case-study.html`, title: "Nature's Treasure Case Study | UCODE", category: 'case_study' },
   { file: 'blog/how-to-choose-a-web-design-agency-sri-lanka.html', url: `${BASE_URL}/blog/how-to-choose-a-web-design-agency-sri-lanka.html`, title: 'How to Choose a Web Design Agency in Sri Lanka | UCODE', category: 'blog' },
   { file: 'blog/website-cost-guide-sri-lanka.html', url: `${BASE_URL}/blog/website-cost-guide-sri-lanka.html`, title: 'Website Cost Guide Sri Lanka | How Much Should a Website Cost? | UCODE', category: 'blog' },
@@ -326,20 +327,22 @@ Featured Social Media Work:
         section_heading: 'Client Projects & Case Studies',
         content_type: 'portfolio',
         content_text: `UCODE Verified Client Projects & Case Studies:
-1. Nature's Treasure (naturestreasurelk.com):
+1. Sip & Play (sipandplaylk.co):
+   - Industry: Commercial Kitchen Engineering, Hospitality Equipment & B2B Solutions.
+   - Challenge: Required a premium digital presence communicating commercial kitchen engineering expertise, showcasing professional hospitality equipment, highlighting major projects, and generating qualified B2B enquiries from hotels, restaurants, cafés, and industrial foodservice businesses.
+   - Solution: High-performance 36-page digital platform combining industrial aesthetics, responsive interfaces, interactive equipment catalogue, 6 commercial landing pages, 20 SEO engineering and hospitality articles, 80+ researched target keywords, 8 competitors analyzed, and Google Analytics & Search Console integration.
+   - Verified PageSpeed Insights (26 Nov 2026): Desktop 100/100 Performance, 100/100 SEO, 100/100 Best Practices; Mobile 99/100 Performance, 100/100 SEO, 100/100 Best Practices. Full case study at universalcode.site/blog/sip-and-play-case-study.html.
+
+2. Nature's Treasure (naturestreasurelk.com):
    - Industry: E-commerce, Natural Organic Products & Backend Engineering (Ceylon spices, herbal remedies).
    - Challenge: Needed a high-speed online storefront backed by robust backend architecture for catalog, inventory, and order management for global buyers.
    - Solution: Bespoke storefront with smooth product filtering, natural aesthetic, custom backend API, speed optimization, and mobile shopping funnel.
    - Outcome: Sub-second load times, streamlined global conversions. Full case study at universalcode.site/blog/natures-treasure-case-study.html.
 
-2. UCODE Agency (universalcode.site):
+3. UCODE Agency (universalcode.site):
    - Industry: Digital Agency, Web Systems & Brand Positioning.
-   - Solution: Modern ultra-fast agency portal, bespoke visual hierarchy, dark/light theme toggle, interactive pricing comparison, and conversion inquiry funnels.
-
-3. Wakanda FC (umarhunais.github.io/Wakanda-FC/):
-   - Industry: Sports Club, Futsal & Brand Media in Sri Lanka.
-   - Solution: Immersive dark-aesthetic sports web hub showcasing futsal squad rosters, championship trophies, player profiles, and club legacy.`,
-        relevant_keywords: ['portfolio', 'work', 'projects', 'natures treasure', 'naturestreasurelk.com', 'wakanda fc', 'futsal', 'case study', 'ecommerce', 'examples']
+   - Solution: Modern ultra-fast agency portal, bespoke visual hierarchy, dark/light theme toggle, interactive pricing comparison, and conversion inquiry funnels.`,
+        relevant_keywords: ['portfolio', 'work', 'projects', 'sip and play', 'sipandplaylk.co', 'commercial kitchen', 'natures treasure', 'naturestreasurelk.com', 'case study', 'ecommerce', 'b2b', 'examples']
       });
 
       chunks.push({

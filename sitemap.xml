@@ -62,6 +62,12 @@
   </url>
 
   <url>
+    <loc>https://universalcode.site/blog/sip-and-play-case-study.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
     <loc>https://universalcode.site/blog/natures-treasure-case-study.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

@@ -1,8 +1,8 @@
 {
-  "crawlDate": "2026-10-19T18:16:20.864Z",
+  "crawlDate": "2026-11-26T08:48:55.955Z",
   "baseUrl": "https://universalcode.site",
-  "totalDiscovered": 20,
-  "processed": 20,
+  "totalDiscovered": 21,
+  "processed": 21,
   "failed": 0,
   "skipped": 0,
   "pages": [
@@ -12,7 +12,7 @@
       "title": "UCODE | Web Design & Digital Marketing Agency in Sri Lanka",
       "description": "UCODE is a premier web design, website development, and social media marketing agency in Sri Lanka crafting custom, high-performance digital experiences.",
       "status": "SUCCESS",
-      "bytes": 27028,
+      "bytes": 29451,
       "jsonLdCount": 1
     },
     {
@@ -39,7 +39,7 @@
       "title": "Work & Portfolio | Web Design & Development Sri Lanka | UCODE",
       "description": "View UCODE",
       "status": "SUCCESS",
-      "bytes": 24630,
+      "bytes": 29232,
       "jsonLdCount": 1
     },
     {
@@ -93,8 +93,17 @@
       "title": "Web Design, Development & SEO Insights | UCODE Sri Lanka",
       "description": "Practical guides and strategic insights on website design, custom web development, SEO, and social media management in Sri Lanka by UCODE.",
       "status": "SUCCESS",
-      "bytes": 17634,
+      "bytes": 18570,
       "jsonLdCount": 1
+    },
+    {
+      "file": "blog/sip-and-play-case-study.html",
+      "url": "https://universalcode.site/blog/sip-and-play-case-study.html",
+      "title": "Sip & Play Case Study: Commercial Kitchen & B2B Website Development | UCODE",
+      "description": "Explore how UCODE engineered Sip & Play",
+      "status": "SUCCESS",
+      "bytes": 35551,
+      "jsonLdCount": 3
     },
     {
       "file": "blog/natures-treasure-case-study.html",
@@ -197,8 +206,8 @@
     "contact": 1,
     "policy": 2,
     "blog_index": 1,
-    "case_study": 1,
+    "case_study": 2,
     "blog": 9
   },
-  "totalChunksGenerated": 88
+  "totalChunksGenerated": 94
 }
