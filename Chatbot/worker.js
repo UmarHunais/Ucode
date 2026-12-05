@@ -30,7 +30,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "about_overview",
-    "page_url": "https://universalcode.site/about.html",
+    "page_url": "https://universalcode.site/about/",
     "page_title": "About UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "Page Overview & Purpose",
     "content_type": "agency_overview",
@@ -55,7 +55,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "about_founders_leadership",
-    "page_url": "https://universalcode.site/about.html",
+    "page_url": "https://universalcode.site/about/",
     "page_title": "About UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "Leadership & Founders",
     "content_type": "team",
@@ -78,7 +78,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "about_philosophy_values",
-    "page_url": "https://universalcode.site/about.html",
+    "page_url": "https://universalcode.site/about/",
     "page_title": "About UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "Philosophy & Core Values",
     "content_type": "agency_overview",
@@ -97,7 +97,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "services_overview",
-    "page_url": "https://universalcode.site/services.html",
+    "page_url": "https://universalcode.site/services/",
     "page_title": "Web Design, Development & Social Media Services Sri Lanka | UCODE",
     "section_heading": "Page Overview & Purpose",
     "content_type": "agency_overview",
@@ -122,7 +122,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "services_web_development_list",
-    "page_url": "https://universalcode.site/services.html",
+    "page_url": "https://universalcode.site/services/",
     "page_title": "Web Design, Development & Social Media Services Sri Lanka | UCODE",
     "section_heading": "Complete Web Design & Development Services",
     "content_type": "service",
@@ -145,7 +145,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "services_social_media_handling",
-    "page_url": "https://universalcode.site/services.html",
+    "page_url": "https://universalcode.site/services/",
     "page_title": "Web Design, Development & Social Media Services Sri Lanka | UCODE",
     "section_heading": "Social Media Handling & Creative Brand Management",
     "content_type": "service",
@@ -166,7 +166,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "work_overview",
-    "page_url": "https://universalcode.site/work.html",
+    "page_url": "https://universalcode.site/work/",
     "page_title": "Work & Portfolio | Web Design & Development Sri Lanka | UCODE",
     "section_heading": "Page Overview & Purpose",
     "content_type": "agency_overview",
@@ -191,11 +191,11 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "work_portfolio_case_studies",
-    "page_url": "https://universalcode.site/work.html",
+    "page_url": "https://universalcode.site/work/",
     "page_title": "Work & Portfolio | Web Design & Development Sri Lanka | UCODE",
     "section_heading": "Client Projects & Case Studies",
     "content_type": "portfolio",
-    "content_text": "UCODE Verified Client Projects & Case Studies:\n1. Sip & Play (sipandplaylk.co):\n   - Industry: Commercial Kitchen Engineering, Hospitality Equipment & B2B Solutions.\n   - Challenge: Required a premium digital presence communicating commercial kitchen engineering expertise, showcasing professional hospitality equipment, highlighting major projects, and generating qualified B2B enquiries from hotels, restaurants, cafés, and industrial foodservice businesses.\n   - Solution: High-performance 36-page digital platform combining industrial aesthetics, responsive interfaces, interactive equipment catalogue, 6 commercial landing pages, 20 SEO engineering and hospitality articles, 80+ researched target keywords, 8 competitors analyzed, and Google Analytics & Search Console integration.\n   - Verified PageSpeed Insights (26 Nov 2026): Desktop 100/100 Performance, 100/100 SEO, 100/100 Best Practices; Mobile 99/100 Performance, 100/100 SEO, 100/100 Best Practices. Full case study at universalcode.site/blog/sip-and-play-case-study.html.\n\n2. Nature's Treasure (naturestreasurelk.com):\n   - Industry: E-commerce, Natural Organic Products & Backend Engineering (Ceylon spices, herbal remedies).\n   - Challenge: Needed a high-speed online storefront backed by robust backend architecture for catalog, inventory, and order management for global buyers.\n   - Solution: Bespoke storefront with smooth product filtering, natural aesthetic, custom backend API, speed optimization, and mobile shopping funnel.\n   - Outcome: Sub-second load times, streamlined global conversions. Full case study at universalcode.site/blog/natures-treasure-case-study.html.\n\n3. UCODE Agency (universalcode.site):\n   - Industry: Digital Agency, Web Systems & Brand Positioning.\n   - Solution: Modern ultra-fast agency portal, bespoke visual hierarchy, dark/light theme toggle, interactive pricing comparison, and conversion inquiry funnels.",
+    "content_text": "UCODE Verified Client Projects & Case Studies:\n1. Sip & Play (sipandplaylk.co):\n   - Industry: Commercial Kitchen Engineering, Hospitality Equipment & B2B Solutions.\n   - Challenge: Required a premium digital presence communicating commercial kitchen engineering expertise, showcasing professional hospitality equipment, highlighting major projects, and generating qualified B2B enquiries from hotels, restaurants, cafés, and industrial foodservice businesses.\n   - Solution: High-performance 36-page digital platform combining industrial aesthetics, responsive interfaces, interactive equipment catalogue, 6 commercial landing pages, 20 SEO engineering and hospitality articles, 80+ researched target keywords, 8 competitors analyzed, and Google Analytics & Search Console integration.\n   - Verified PageSpeed Insights (26 Nov 2026): Desktop 100/100 Performance, 100/100 SEO, 100/100 Best Practices; Mobile 99/100 Performance, 100/100 SEO, 100/100 Best Practices. Full case study at universalcode.site/blog/sip-and-play-case-study.\n\n2. Nature's Treasure (naturestreasurelk.com):\n   - Industry: E-commerce, Natural Organic Products & Backend Engineering (Ceylon spices, herbal remedies).\n   - Challenge: Needed a high-speed online storefront backed by robust backend architecture for catalog, inventory, and order management for global buyers.\n   - Solution: Bespoke storefront with smooth product filtering, natural aesthetic, custom backend API, speed optimization, and mobile shopping funnel.\n   - Outcome: Sub-second load times, streamlined global conversions. Full case study at universalcode.site/blog/natures-treasure-case-study.\n\n3. UCODE Agency (universalcode.site):\n   - Industry: Digital Agency, Web Systems & Brand Positioning.\n   - Solution: Modern ultra-fast agency portal, bespoke visual hierarchy, dark/light theme toggle, interactive pricing comparison, and conversion inquiry funnels.",
     "relevant_keywords": [
       "portfolio",
       "work",
@@ -213,7 +213,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "work_conceptual_sandbox",
-    "page_url": "https://universalcode.site/work.html",
+    "page_url": "https://universalcode.site/work/",
     "page_title": "Work & Portfolio | Web Design & Development Sri Lanka | UCODE",
     "section_heading": "Creative Sandbox & Conceptual Prototypes",
     "content_type": "portfolio",
@@ -235,7 +235,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "pricing_overview",
-    "page_url": "https://universalcode.site/pricing.html",
+    "page_url": "https://universalcode.site/pricing/",
     "page_title": "Website Design Pricing & Packages Sri Lanka | UCODE",
     "section_heading": "Page Overview & Purpose",
     "content_type": "agency_overview",
@@ -260,7 +260,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "pricing_packages_core",
-    "page_url": "https://universalcode.site/pricing.html",
+    "page_url": "https://universalcode.site/pricing/",
     "page_title": "Website Design Pricing & Packages Sri Lanka | UCODE",
     "section_heading": "Website Packages & Exact Prices",
     "content_type": "pricing",
@@ -287,7 +287,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "pricing_comparison_table",
-    "page_url": "https://universalcode.site/pricing.html",
+    "page_url": "https://universalcode.site/pricing/",
     "page_title": "Website Design Pricing & Packages Sri Lanka | UCODE",
     "section_heading": "Detailed Package Comparison Table",
     "content_type": "pricing_comparison",
@@ -308,7 +308,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "process_overview",
-    "page_url": "https://universalcode.site/process.html",
+    "page_url": "https://universalcode.site/process/",
     "page_title": "Our Web Design & Development Process | UCODE Sri Lanka",
     "section_heading": "Page Overview & Purpose",
     "content_type": "agency_overview",
@@ -333,7 +333,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "process_7_stages",
-    "page_url": "https://universalcode.site/process.html",
+    "page_url": "https://universalcode.site/process/",
     "page_title": "Our Web Design & Development Process | UCODE Sri Lanka",
     "section_heading": "UCODE 7-Stage Engineering Methodology",
     "content_type": "process",
@@ -356,7 +356,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "contact_overview",
-    "page_url": "https://universalcode.site/contact.html",
+    "page_url": "https://universalcode.site/contact/",
     "page_title": "Contact UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "Page Overview & Purpose",
     "content_type": "agency_overview",
@@ -381,7 +381,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_contact_html_how_long_does_a_website_take_",
-    "page_url": "https://universalcode.site/contact.html",
+    "page_url": "https://universalcode.site/contact/",
     "page_title": "Contact UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "FAQ: How long does a website take?",
     "content_type": "faq",
@@ -406,7 +406,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_contact_html_what_technologies_do_you_use_",
-    "page_url": "https://universalcode.site/contact.html",
+    "page_url": "https://universalcode.site/contact/",
     "page_title": "Contact UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "FAQ: What technologies do you use?",
     "content_type": "faq",
@@ -431,7 +431,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_contact_html_do_you_provide_hosting_",
-    "page_url": "https://universalcode.site/contact.html",
+    "page_url": "https://universalcode.site/contact/",
     "page_title": "Contact UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "FAQ: Do you provide hosting?",
     "content_type": "faq",
@@ -454,7 +454,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_contact_html_can_you_redesign_an_existing_w",
-    "page_url": "https://universalcode.site/contact.html",
+    "page_url": "https://universalcode.site/contact/",
     "page_title": "Contact UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "FAQ: Can you redesign an existing website?",
     "content_type": "faq",
@@ -477,7 +477,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_contact_html_will_the_website_be_mobile_res",
-    "page_url": "https://universalcode.site/contact.html",
+    "page_url": "https://universalcode.site/contact/",
     "page_title": "Contact UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "FAQ: Will the website be mobile responsive?",
     "content_type": "faq",
@@ -497,7 +497,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_contact_html_do_you_provide_seo_",
-    "page_url": "https://universalcode.site/contact.html",
+    "page_url": "https://universalcode.site/contact/",
     "page_title": "Contact UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "FAQ: Do you provide SEO?",
     "content_type": "faq",
@@ -520,7 +520,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_contact_html_can_i_update_the_website_mysel",
-    "page_url": "https://universalcode.site/contact.html",
+    "page_url": "https://universalcode.site/contact/",
     "page_title": "Contact UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "FAQ: Can I update the website myself?",
     "content_type": "faq",
@@ -543,7 +543,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_contact_html_do_you_provide_maintenance_",
-    "page_url": "https://universalcode.site/contact.html",
+    "page_url": "https://universalcode.site/contact/",
     "page_title": "Contact UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "FAQ: Do you provide maintenance?",
     "content_type": "faq",
@@ -564,7 +564,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_contact_html_how_does_the_payment_process_w",
-    "page_url": "https://universalcode.site/contact.html",
+    "page_url": "https://universalcode.site/contact/",
     "page_title": "Contact UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "FAQ: How does the payment process work?",
     "content_type": "faq",
@@ -586,7 +586,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_contact_html_how_many_revisions_are_include",
-    "page_url": "https://universalcode.site/contact.html",
+    "page_url": "https://universalcode.site/contact/",
     "page_title": "Contact UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "FAQ: How many revisions are included?",
     "content_type": "faq",
@@ -608,11 +608,11 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "contact_official_details",
-    "page_url": "https://universalcode.site/contact.html",
+    "page_url": "https://universalcode.site/contact/",
     "page_title": "Contact UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "Official Contact Channels & Inquiries",
     "content_type": "contact",
-    "content_text": "UCODE Official Contact Information & Links:\n- Website: https://universalcode.site\n- Direct WhatsApp: +94 76 059 5115 (Clickable link: https://wa.me/94760595115)\n- Official Email: ucodelk26@gmail.com (mailto:ucodelk26@gmail.com)\n- Instagram: https://www.instagram.com/ucodelk/ (@ucodelk)\n- Project Inquiry Form: Available directly on https://universalcode.site/contact.html\n- Leadership: Abdullah Arshad (Co-Founder & CEO) and Umar Hunais (Co-Founder & COO)\n- Typical Initial Response Time: Within 24 hours for project inquiries and scope estimates.",
+    "content_text": "UCODE Official Contact Information & Links:\n- Website: https://universalcode.site\n- Direct WhatsApp: +94 76 059 5115 (Clickable link: https://wa.me/94760595115)\n- Official Email: ucodelk26@gmail.com (mailto:ucodelk26@gmail.com)\n- Instagram: https://www.instagram.com/ucodelk/ (@ucodelk)\n- Project Inquiry Form: Available directly on https://universalcode.site/contact\n- Leadership: Abdullah Arshad (Co-Founder & CEO) and Umar Hunais (Co-Founder & COO)\n- Typical Initial Response Time: Within 24 hours for project inquiries and scope estimates.",
     "relevant_keywords": [
       "contact",
       "whatsapp",
@@ -631,7 +631,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "privacy_overview",
-    "page_url": "https://universalcode.site/privacy.html",
+    "page_url": "https://universalcode.site/privacy/",
     "page_title": "Privacy Policy | UCODE Web & Digital Agency",
     "section_heading": "Page Overview & Purpose",
     "content_type": "agency_overview",
@@ -656,7 +656,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "privacy_policy_data",
-    "page_url": "https://universalcode.site/privacy.html",
+    "page_url": "https://universalcode.site/privacy/",
     "page_title": "Privacy Policy | UCODE Web & Digital Agency",
     "section_heading": "Privacy Policy & Data Handling",
     "content_type": "policy",
@@ -674,7 +674,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "terms_overview",
-    "page_url": "https://universalcode.site/terms.html",
+    "page_url": "https://universalcode.site/terms/",
     "page_title": "Terms & Conditions | UCODE Web & Digital Agency",
     "section_heading": "Page Overview & Purpose",
     "content_type": "agency_overview",
@@ -699,7 +699,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "terms_legal_policies",
-    "page_url": "https://universalcode.site/terms.html",
+    "page_url": "https://universalcode.site/terms/",
     "page_title": "Terms & Conditions | UCODE Web & Digital Agency",
     "section_heading": "Terms of Service, Revisions & Payment Terms",
     "content_type": "policy",
@@ -721,7 +721,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "blog_overview",
-    "page_url": "https://universalcode.site/blog.html",
+    "page_url": "https://universalcode.site/blog/",
     "page_title": "Web Design, Development & SEO Insights | UCODE Sri Lanka",
     "section_heading": "Page Overview & Purpose",
     "content_type": "agency_overview",
@@ -746,7 +746,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "sip-and-play-case-study_overview",
-    "page_url": "https://universalcode.site/blog/sip-and-play-case-study.html",
+    "page_url": "https://universalcode.site/blog/sip-and-play-case-study/",
     "page_title": "Sip & Play Case Study: Commercial Kitchen & B2B Website Development | UCODE",
     "section_heading": "Page Overview & Purpose",
     "content_type": "case_study",
@@ -771,7 +771,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_sip-and-play-case-study_html_what_did_ucode_build_for_sip_p",
-    "page_url": "https://universalcode.site/blog/sip-and-play-case-study.html",
+    "page_url": "https://universalcode.site/blog/sip-and-play-case-study/",
     "page_title": "Sip & Play Case Study: Commercial Kitchen & B2B Website Development | UCODE",
     "section_heading": "FAQ: What did UCODE build for Sip & Play?",
     "content_type": "faq",
@@ -796,7 +796,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_sip-and-play-case-study_html_how_did_ucode_approach_technic",
-    "page_url": "https://universalcode.site/blog/sip-and-play-case-study.html",
+    "page_url": "https://universalcode.site/blog/sip-and-play-case-study/",
     "page_title": "Sip & Play Case Study: Commercial Kitchen & B2B Website Development | UCODE",
     "section_heading": "FAQ: How did UCODE approach technical SEO and keyword strategy for Sip & Play?",
     "content_type": "faq",
@@ -821,7 +821,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_sip-and-play-case-study_html_what_google_pagespeed_insights",
-    "page_url": "https://universalcode.site/blog/sip-and-play-case-study.html",
+    "page_url": "https://universalcode.site/blog/sip-and-play-case-study/",
     "page_title": "Sip & Play Case Study: Commercial Kitchen & B2B Website Development | UCODE",
     "section_heading": "FAQ: What Google PageSpeed Insights scores did the Sip & Play homepage achieve?",
     "content_type": "faq",
@@ -846,7 +846,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_sip-and-play-case-study_html_can_ucode_develop_similar_b2b_",
-    "page_url": "https://universalcode.site/blog/sip-and-play-case-study.html",
+    "page_url": "https://universalcode.site/blog/sip-and-play-case-study/",
     "page_title": "Sip & Play Case Study: Commercial Kitchen & B2B Website Development | UCODE",
     "section_heading": "FAQ: Can UCODE develop similar B2B, industrial, and hospitality websites in Sri Lanka?",
     "content_type": "faq",
@@ -871,7 +871,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "sip-and-play-case-study_deep",
-    "page_url": "https://universalcode.site/blog/sip-and-play-case-study.html",
+    "page_url": "https://universalcode.site/blog/sip-and-play-case-study/",
     "page_title": "Sip & Play Case Study: Commercial Kitchen & B2B Website Development | UCODE",
     "section_heading": "Article Insights: Sip & Play Case Study: Commercial Kitchen & B2B Website Development | UCODE",
     "content_type": "case_study",
@@ -896,7 +896,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "natures-treasure-case-study_overview",
-    "page_url": "https://universalcode.site/blog/natures-treasure-case-study.html",
+    "page_url": "https://universalcode.site/blog/natures-treasure-case-study/",
     "page_title": "Natures Treasure Case Study | UCODE Digital Agency",
     "section_heading": "Page Overview & Purpose",
     "content_type": "case_study",
@@ -921,7 +921,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_natures-treasure-case-study_html_what_did_ucode_do_for_nature_s",
-    "page_url": "https://universalcode.site/blog/natures-treasure-case-study.html",
+    "page_url": "https://universalcode.site/blog/natures-treasure-case-study/",
     "page_title": "Nature's Treasure Case Study | UCODE",
     "section_heading": "FAQ: What did UCODE do for Nature's Treasure?",
     "content_type": "faq",
@@ -946,7 +946,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_natures-treasure-case-study_html_why_did_nature_s_treasure_choo",
-    "page_url": "https://universalcode.site/blog/natures-treasure-case-study.html",
+    "page_url": "https://universalcode.site/blog/natures-treasure-case-study/",
     "page_title": "Nature's Treasure Case Study | UCODE",
     "section_heading": "FAQ: Why did Nature's Treasure choose custom web development over WordPress or Shopify?",
     "content_type": "faq",
@@ -971,7 +971,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_natures-treasure-case-study_html_how_does_the_custom_roi_calcul",
-    "page_url": "https://universalcode.site/blog/natures-treasure-case-study.html",
+    "page_url": "https://universalcode.site/blog/natures-treasure-case-study/",
     "page_title": "Nature's Treasure Case Study | UCODE",
     "section_heading": "FAQ: How does the custom ROI calculator benefit Nature's Treasure investors?",
     "content_type": "faq",
@@ -996,7 +996,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_natures-treasure-case-study_html_can_ucode_build_similar_custom",
-    "page_url": "https://universalcode.site/blog/natures-treasure-case-study.html",
+    "page_url": "https://universalcode.site/blog/natures-treasure-case-study/",
     "page_title": "Nature's Treasure Case Study | UCODE",
     "section_heading": "FAQ: Can UCODE build similar custom dashboards for other Sri Lankan businesses?",
     "content_type": "faq",
@@ -1021,7 +1021,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "natures-treasure-case-study_deep",
-    "page_url": "https://universalcode.site/blog/natures-treasure-case-study.html",
+    "page_url": "https://universalcode.site/blog/natures-treasure-case-study/",
     "page_title": "Natures Treasure Case Study | UCODE Digital Agency",
     "section_heading": "Article Insights: Natures Treasure Case Study | UCODE Digital Agency",
     "content_type": "case_study",
@@ -1046,7 +1046,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "how-to-choose-a-web-design-agency-sri-lanka_overview",
-    "page_url": "https://universalcode.site/blog/how-to-choose-a-web-design-agency-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/how-to-choose-a-web-design-agency-sri-lanka/",
     "page_title": "How to Choose a Web Design Agency in Sri Lanka | UCODE",
     "section_heading": "Page Overview & Purpose",
     "content_type": "blog",
@@ -1071,7 +1071,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_how-to-choose-a-web-design-agency-sri-lanka_html_how_do_i_know_if_a_sri_lankan_",
-    "page_url": "https://universalcode.site/blog/how-to-choose-a-web-design-agency-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/how-to-choose-a-web-design-agency-sri-lanka/",
     "page_title": "How to Choose a Web Design Agency in Sri Lanka | UCODE",
     "section_heading": "FAQ: How do I know if a Sri Lankan web design agency builds custom sites or uses pre-built templates?",
     "content_type": "faq",
@@ -1096,7 +1096,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_how-to-choose-a-web-design-agency-sri-lanka_html_what_questions_should_i_ask_be",
-    "page_url": "https://universalcode.site/blog/how-to-choose-a-web-design-agency-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/how-to-choose-a-web-design-agency-sri-lanka/",
     "page_title": "How to Choose a Web Design Agency in Sri Lanka | UCODE",
     "section_heading": "FAQ: What questions should I ask before hiring a web development agency in Sri Lanka?",
     "content_type": "faq",
@@ -1121,7 +1121,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_how-to-choose-a-web-design-agency-sri-lanka_html_what_are_the_biggest_red_flags",
-    "page_url": "https://universalcode.site/blog/how-to-choose-a-web-design-agency-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/how-to-choose-a-web-design-agency-sri-lanka/",
     "page_title": "How to Choose a Web Design Agency in Sri Lanka | UCODE",
     "section_heading": "FAQ: What are the biggest red flags when hiring a web design company?",
     "content_type": "faq",
@@ -1146,7 +1146,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "how-to-choose-a-web-design-agency-sri-lanka_deep",
-    "page_url": "https://universalcode.site/blog/how-to-choose-a-web-design-agency-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/how-to-choose-a-web-design-agency-sri-lanka/",
     "page_title": "How to Choose a Web Design Agency in Sri Lanka | UCODE",
     "section_heading": "Article Insights: How to Choose a Web Design Agency in Sri Lanka | UCODE",
     "content_type": "blog",
@@ -1171,7 +1171,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "website-cost-guide-sri-lanka_overview",
-    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka/",
     "page_title": "Website Cost Guide Sri Lanka | How Much Should a Website Cost? | UCODE",
     "section_heading": "Page Overview & Purpose",
     "content_type": "blog",
@@ -1196,7 +1196,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_website-cost-guide-sri-lanka_html_how_much_does_a_website_cost_i",
-    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka/",
     "page_title": "Website Cost Guide Sri Lanka | How Much Should a Website Cost? | UCODE",
     "section_heading": "FAQ: How much does a website cost in Sri Lanka?",
     "content_type": "faq",
@@ -1221,7 +1221,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_website-cost-guide-sri-lanka_html_why_do_website_quotes_vary_so_",
-    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka/",
     "page_title": "Website Cost Guide Sri Lanka | How Much Should a Website Cost? | UCODE",
     "section_heading": "FAQ: Why do website quotes vary so drastically in Sri Lanka?",
     "content_type": "faq",
@@ -1246,7 +1246,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_website-cost-guide-sri-lanka_html_what_is_the_cheapest_way_to_bu",
-    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka/",
     "page_title": "Website Cost Guide Sri Lanka | How Much Should a Website Cost? | UCODE",
     "section_heading": "FAQ: What is the cheapest way to build a business website?",
     "content_type": "faq",
@@ -1271,7 +1271,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_website-cost-guide-sri-lanka_html_how_much_does_an_e_commerce_we",
-    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka/",
     "page_title": "Website Cost Guide Sri Lanka | How Much Should a Website Cost? | UCODE",
     "section_heading": "FAQ: How much does an e-commerce website cost in Sri Lanka?",
     "content_type": "faq",
@@ -1296,7 +1296,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_website-cost-guide-sri-lanka_html_are_domain_names_and_web_hosti",
-    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka/",
     "page_title": "Website Cost Guide Sri Lanka | How Much Should a Website Cost? | UCODE",
     "section_heading": "FAQ: Are domain names and web hosting included in website packages?",
     "content_type": "faq",
@@ -1321,7 +1321,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_website-cost-guide-sri-lanka_html_how_much_does_website_maintena",
-    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka/",
     "page_title": "Website Cost Guide Sri Lanka | How Much Should a Website Cost? | UCODE",
     "section_heading": "FAQ: How much does website maintenance cost after launch?",
     "content_type": "faq",
@@ -1346,7 +1346,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_website-cost-guide-sri-lanka_html_why_are_custom_coded_websites_",
-    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka/",
     "page_title": "Website Cost Guide Sri Lanka | How Much Should a Website Cost? | UCODE",
     "section_heading": "FAQ: Why are custom-coded websites more expensive than templates?",
     "content_type": "faq",
@@ -1371,7 +1371,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_website-cost-guide-sri-lanka_html_how_long_does_it_take_to_build",
-    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka/",
     "page_title": "Website Cost Guide Sri Lanka | How Much Should a Website Cost? | UCODE",
     "section_heading": "FAQ: How long does it take to build a website in Sri Lanka?",
     "content_type": "faq",
@@ -1396,7 +1396,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "website-cost-guide-sri-lanka_deep",
-    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka/",
     "page_title": "Website Cost Guide Sri Lanka | How Much Should a Website Cost? | UCODE",
     "section_heading": "Article Insights: Website Cost Guide Sri Lanka | How Much Should a Website Cost? | UCODE",
     "content_type": "blog",
@@ -1421,7 +1421,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "template-vs-custom-website_overview",
-    "page_url": "https://universalcode.site/blog/template-vs-custom-website.html",
+    "page_url": "https://universalcode.site/blog/template-vs-custom-website/",
     "page_title": "Template vs Custom Website: Key Differences | UCODE",
     "section_heading": "Page Overview & Purpose",
     "content_type": "blog",
@@ -1446,7 +1446,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_template-vs-custom-website_html_is_a_custom_coded_website_fast",
-    "page_url": "https://universalcode.site/blog/template-vs-custom-website.html",
+    "page_url": "https://universalcode.site/blog/template-vs-custom-website/",
     "page_title": "Template vs Custom Website Sri Lanka | UCODE",
     "section_heading": "FAQ: Is a custom-coded website faster than a pre-built template website?",
     "content_type": "faq",
@@ -1471,7 +1471,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_template-vs-custom-website_html_which_option_is_cheaper_long_t",
-    "page_url": "https://universalcode.site/blog/template-vs-custom-website.html",
+    "page_url": "https://universalcode.site/blog/template-vs-custom-website/",
     "page_title": "Template vs Custom Website Sri Lanka | UCODE",
     "section_heading": "FAQ: Which option is cheaper long-term: a template or a custom-coded site?",
     "content_type": "faq",
@@ -1496,7 +1496,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_template-vs-custom-website_html_when_should_a_sri_lankan_busin",
-    "page_url": "https://universalcode.site/blog/template-vs-custom-website.html",
+    "page_url": "https://universalcode.site/blog/template-vs-custom-website/",
     "page_title": "Template vs Custom Website Sri Lanka | UCODE",
     "section_heading": "FAQ: When should a Sri Lankan business choose custom web development over a template?",
     "content_type": "faq",
@@ -1521,7 +1521,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "template-vs-custom-website_deep",
-    "page_url": "https://universalcode.site/blog/template-vs-custom-website.html",
+    "page_url": "https://universalcode.site/blog/template-vs-custom-website/",
     "page_title": "Template vs Custom Website: Key Differences | UCODE",
     "section_heading": "Article Insights: Template vs Custom Website: Key Differences | UCODE",
     "content_type": "blog",
@@ -1546,7 +1546,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "why-your-website-is-slow_overview",
-    "page_url": "https://universalcode.site/blog/why-your-website-is-slow.html",
+    "page_url": "https://universalcode.site/blog/why-your-website-is-slow/",
     "page_title": "Why Your Website Is Slow (And How to Fix It) | UCODE",
     "section_heading": "Page Overview & Purpose",
     "content_type": "blog",
@@ -1571,7 +1571,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_why-your-website-is-slow_html_why_is_page_load_speed_so_impo",
-    "page_url": "https://universalcode.site/blog/why-your-website-is-slow.html",
+    "page_url": "https://universalcode.site/blog/why-your-website-is-slow/",
     "page_title": "Why Your Website Is Slow and How to Fix It | UCODE",
     "section_heading": "FAQ: Why is page load speed so important for search rankings and sales?",
     "content_type": "faq",
@@ -1596,7 +1596,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_why-your-website-is-slow_html_what_are_the_most_common_techn",
-    "page_url": "https://universalcode.site/blog/why-your-website-is-slow.html",
+    "page_url": "https://universalcode.site/blog/why-your-website-is-slow/",
     "page_title": "Why Your Website Is Slow and How to Fix It | UCODE",
     "section_heading": "FAQ: What are the most common technical causes of slow website speed?",
     "content_type": "faq",
@@ -1621,7 +1621,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_why-your-website-is-slow_html_how_does_ucode_optimize_websit",
-    "page_url": "https://universalcode.site/blog/why-your-website-is-slow.html",
+    "page_url": "https://universalcode.site/blog/why-your-website-is-slow/",
     "page_title": "Why Your Website Is Slow and How to Fix It | UCODE",
     "section_heading": "FAQ: How does UCODE optimize websites for sub-second page speed?",
     "content_type": "faq",
@@ -1646,7 +1646,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "why-your-website-is-slow_deep",
-    "page_url": "https://universalcode.site/blog/why-your-website-is-slow.html",
+    "page_url": "https://universalcode.site/blog/why-your-website-is-slow/",
     "page_title": "Why Your Website Is Slow (And How to Fix It) | UCODE",
     "section_heading": "Article Insights: Why Your Website Is Slow (And How to Fix It) | UCODE",
     "content_type": "blog",
@@ -1671,7 +1671,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "what-is-a-cms_overview",
-    "page_url": "https://universalcode.site/blog/what-is-a-cms.html",
+    "page_url": "https://universalcode.site/blog/what-is-a-cms/",
     "page_title": "What Is a CMS & Does Your Business Need One? | UCODE",
     "section_heading": "Page Overview & Purpose",
     "content_type": "blog",
@@ -1696,7 +1696,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_what-is-a-cms_html_what_is_a_content_management_s",
-    "page_url": "https://universalcode.site/blog/what-is-a-cms.html",
+    "page_url": "https://universalcode.site/blog/what-is-a-cms/",
     "page_title": "What Is a CMS and Does Your Business Need One? | UCODE",
     "section_heading": "FAQ: What is a Content Management System (CMS)?",
     "content_type": "faq",
@@ -1721,7 +1721,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_what-is-a-cms_html_does_every_small_business_webs",
-    "page_url": "https://universalcode.site/blog/what-is-a-cms.html",
+    "page_url": "https://universalcode.site/blog/what-is-a-cms/",
     "page_title": "What Is a CMS and Does Your Business Need One? | UCODE",
     "section_heading": "FAQ: Does every small business website need a CMS?",
     "content_type": "faq",
@@ -1746,7 +1746,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_what-is-a-cms_html_how_does_a_custom_cms_backend_",
-    "page_url": "https://universalcode.site/blog/what-is-a-cms.html",
+    "page_url": "https://universalcode.site/blog/what-is-a-cms/",
     "page_title": "What Is a CMS and Does Your Business Need One? | UCODE",
     "section_heading": "FAQ: How does a custom CMS backend differ from WordPress?",
     "content_type": "faq",
@@ -1771,7 +1771,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "what-is-a-cms_deep",
-    "page_url": "https://universalcode.site/blog/what-is-a-cms.html",
+    "page_url": "https://universalcode.site/blog/what-is-a-cms/",
     "page_title": "What Is a CMS & Does Your Business Need One? | UCODE",
     "section_heading": "Article Insights: What Is a CMS & Does Your Business Need One? | UCODE",
     "content_type": "blog",
@@ -1796,7 +1796,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "signs-your-website-is-costing-customers_overview",
-    "page_url": "https://universalcode.site/blog/signs-your-website-is-costing-customers.html",
+    "page_url": "https://universalcode.site/blog/signs-your-website-is-costing-customers/",
     "page_title": "7 Signs Your Website Is Costing You Customers | UCODE",
     "section_heading": "Page Overview & Purpose",
     "content_type": "blog",
@@ -1821,7 +1821,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_signs-your-website-is-costing-customers_html_how_do_i_know_if_my_business_w",
-    "page_url": "https://universalcode.site/blog/signs-your-website-is-costing-customers.html",
+    "page_url": "https://universalcode.site/blog/signs-your-website-is-costing-customers/",
     "page_title": "7 Signs Your Website Is Costing You Customers | UCODE",
     "section_heading": "FAQ: How do I know if my business website is losing potential customers?",
     "content_type": "faq",
@@ -1846,7 +1846,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_signs-your-website-is-costing-customers_html_what_is_the_single_biggest_des",
-    "page_url": "https://universalcode.site/blog/signs-your-website-is-costing-customers.html",
+    "page_url": "https://universalcode.site/blog/signs-your-website-is-costing-customers/",
     "page_title": "7 Signs Your Website Is Costing You Customers | UCODE",
     "section_heading": "FAQ: What is the single biggest design flaw that destroys website conversions?",
     "content_type": "faq",
@@ -1871,7 +1871,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_signs-your-website-is-costing-customers_html_how_does_ucode_fix_broken_user",
-    "page_url": "https://universalcode.site/blog/signs-your-website-is-costing-customers.html",
+    "page_url": "https://universalcode.site/blog/signs-your-website-is-costing-customers/",
     "page_title": "7 Signs Your Website Is Costing You Customers | UCODE",
     "section_heading": "FAQ: How does UCODE fix broken user experiences on business websites?",
     "content_type": "faq",
@@ -1896,7 +1896,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "signs-your-website-is-costing-customers_deep",
-    "page_url": "https://universalcode.site/blog/signs-your-website-is-costing-customers.html",
+    "page_url": "https://universalcode.site/blog/signs-your-website-is-costing-customers/",
     "page_title": "7 Signs Your Website Is Costing You Customers | UCODE",
     "section_heading": "Article Insights: 7 Signs Your Website Is Costing You Customers | UCODE",
     "content_type": "blog",
@@ -1921,7 +1921,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "seo-basics-for-small-business_overview",
-    "page_url": "https://universalcode.site/blog/seo-basics-for-small-business.html",
+    "page_url": "https://universalcode.site/blog/seo-basics-for-small-business/",
     "page_title": "SEO Basics for Small Business Owners: What Matters | UCODE",
     "section_heading": "Page Overview & Purpose",
     "content_type": "blog",
@@ -1946,7 +1946,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_seo-basics-for-small-business_html_what_is_the_difference_between",
-    "page_url": "https://universalcode.site/blog/seo-basics-for-small-business.html",
+    "page_url": "https://universalcode.site/blog/seo-basics-for-small-business/",
     "page_title": "SEO Basics for Small Business in Sri Lanka | UCODE",
     "section_heading": "FAQ: What is the difference between technical SEO and content SEO?",
     "content_type": "faq",
@@ -1971,7 +1971,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_seo-basics-for-small-business_html_how_long_does_it_take_for_a_ne",
-    "page_url": "https://universalcode.site/blog/seo-basics-for-small-business.html",
+    "page_url": "https://universalcode.site/blog/seo-basics-for-small-business/",
     "page_title": "SEO Basics for Small Business in Sri Lanka | UCODE",
     "section_heading": "FAQ: How long does it take for a new website to rank on Google in Sri Lanka?",
     "content_type": "faq",
@@ -1996,7 +1996,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_seo-basics-for-small-business_html_why_are_hand_coded_websites_be",
-    "page_url": "https://universalcode.site/blog/seo-basics-for-small-business.html",
+    "page_url": "https://universalcode.site/blog/seo-basics-for-small-business/",
     "page_title": "SEO Basics for Small Business in Sri Lanka | UCODE",
     "section_heading": "FAQ: Why are hand-coded websites better for SEO than WordPress templates?",
     "content_type": "faq",
@@ -2021,7 +2021,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "seo-basics-for-small-business_deep",
-    "page_url": "https://universalcode.site/blog/seo-basics-for-small-business.html",
+    "page_url": "https://universalcode.site/blog/seo-basics-for-small-business/",
     "page_title": "SEO Basics for Small Business Owners: What Matters | UCODE",
     "section_heading": "Article Insights: SEO Basics for Small Business Owners: What Matters | UCODE",
     "content_type": "blog",
@@ -2046,7 +2046,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "website-maintenance-after-launch_overview",
-    "page_url": "https://universalcode.site/blog/website-maintenance-after-launch.html",
+    "page_url": "https://universalcode.site/blog/website-maintenance-after-launch/",
     "page_title": "Website Maintenance: What Happens After Launch? | UCODE",
     "section_heading": "Page Overview & Purpose",
     "content_type": "blog",
@@ -2071,7 +2071,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_website-maintenance-after-launch_html_why_is_website_maintenance_nec",
-    "page_url": "https://universalcode.site/blog/website-maintenance-after-launch.html",
+    "page_url": "https://universalcode.site/blog/website-maintenance-after-launch/",
     "page_title": "Website Maintenance After Launch: What You Need to Know | UCODE",
     "section_heading": "FAQ: Why is website maintenance necessary after a website goes live?",
     "content_type": "faq",
@@ -2096,7 +2096,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_website-maintenance-after-launch_html_how_much_does_ongoing_website_",
-    "page_url": "https://universalcode.site/blog/website-maintenance-after-launch.html",
+    "page_url": "https://universalcode.site/blog/website-maintenance-after-launch/",
     "page_title": "Website Maintenance After Launch: What You Need to Know | UCODE",
     "section_heading": "FAQ: How much does ongoing website maintenance cost in Sri Lanka?",
     "content_type": "faq",
@@ -2121,7 +2121,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_website-maintenance-after-launch_html_what_happens_if_a_business_neg",
-    "page_url": "https://universalcode.site/blog/website-maintenance-after-launch.html",
+    "page_url": "https://universalcode.site/blog/website-maintenance-after-launch/",
     "page_title": "Website Maintenance After Launch: What You Need to Know | UCODE",
     "section_heading": "FAQ: What happens if a business neglects website maintenance?",
     "content_type": "faq",
@@ -2146,7 +2146,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "website-maintenance-after-launch_deep",
-    "page_url": "https://universalcode.site/blog/website-maintenance-after-launch.html",
+    "page_url": "https://universalcode.site/blog/website-maintenance-after-launch/",
     "page_title": "Website Maintenance: What Happens After Launch? | UCODE",
     "section_heading": "Article Insights: Website Maintenance: What Happens After Launch? | UCODE",
     "content_type": "blog",
@@ -2171,7 +2171,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "ecommerce-vs-business-website_overview",
-    "page_url": "https://universalcode.site/blog/ecommerce-vs-business-website.html",
+    "page_url": "https://universalcode.site/blog/ecommerce-vs-business-website/",
     "page_title": "E-commerce vs Business Website: Which Do You Need? | UCODE",
     "section_heading": "Page Overview & Purpose",
     "content_type": "blog",
@@ -2196,7 +2196,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_ecommerce-vs-business-website_html_what_is_the_key_difference_bet",
-    "page_url": "https://universalcode.site/blog/ecommerce-vs-business-website.html",
+    "page_url": "https://universalcode.site/blog/ecommerce-vs-business-website/",
     "page_title": "E-commerce vs Business Website: Which One Does Your Business Need? | UCODE",
     "section_heading": "FAQ: What is the key difference between a business website and an e-commerce website?",
     "content_type": "faq",
@@ -2221,7 +2221,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_ecommerce-vs-business-website_html_can_a_business_website_also_in",
-    "page_url": "https://universalcode.site/blog/ecommerce-vs-business-website.html",
+    "page_url": "https://universalcode.site/blog/ecommerce-vs-business-website/",
     "page_title": "E-commerce vs Business Website: Which One Does Your Business Need? | UCODE",
     "section_heading": "FAQ: Can a business website also include online ordering or product displays?",
     "content_type": "faq",
@@ -2246,7 +2246,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_ecommerce-vs-business-website_html_which_type_of_website_costs_mo",
-    "page_url": "https://universalcode.site/blog/ecommerce-vs-business-website.html",
+    "page_url": "https://universalcode.site/blog/ecommerce-vs-business-website/",
     "page_title": "E-commerce vs Business Website: Which One Does Your Business Need? | UCODE",
     "section_heading": "FAQ: Which type of website costs more to build and maintain?",
     "content_type": "faq",
@@ -2271,7 +2271,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     "id": "ecommerce-vs-business-website_deep",
-    "page_url": "https://universalcode.site/blog/ecommerce-vs-business-website.html",
+    "page_url": "https://universalcode.site/blog/ecommerce-vs-business-website/",
     "page_title": "E-commerce vs Business Website: Which Do You Need? | UCODE",
     "section_heading": "Article Insights: E-commerce vs Business Website: Which Do You Need? | UCODE",
     "content_type": "blog",
@@ -2305,19 +2305,19 @@ const KNOWLEDGE_BASE = [
  */
 
 const CORS_HEADERS = {
-    "Access-Control-Allow-Origin": "*",
-    "Access-Control-Allow-Methods": "POST, OPTIONS",
-    "Access-Control-Allow-Headers": "Content-Type",
+  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Methods": "POST, OPTIONS",
+  "Access-Control-Allow-Headers": "Content-Type",
 };
 
 function jsonResponse(data, status = 200) {
-    return new Response(JSON.stringify(data), {
-        status,
-        headers: {
-            ...CORS_HEADERS,
-            "Content-Type": "application/json",
-        },
-    });
+  return new Response(JSON.stringify(data), {
+    status,
+    headers: {
+      ...CORS_HEADERS,
+      "Content-Type": "application/json",
+    },
+  });
 }
 
 /**
@@ -2325,113 +2325,113 @@ function jsonResponse(data, status = 200) {
  * relevant knowledge chunks based on query intent and entity matching.
  */
 function retrieveContext(query, history = [], maxChunks = 4) {
-    if (!Array.isArray(KNOWLEDGE_BASE) || KNOWLEDGE_BASE.length === 0) {
-        return [];
+  if (!Array.isArray(KNOWLEDGE_BASE) || KNOWLEDGE_BASE.length === 0) {
+    return [];
+  }
+
+  // Include the previous user message for follow-up questions
+  const userMessages = history.filter(h => h && h.role === "user");
+  const prevUserMsg = userMessages.length > 1
+    ? (userMessages[userMessages.length - 2]?.parts?.[0]?.text || "")
+    : "";
+
+  const combinedQuery = (prevUserMsg ? prevUserMsg + " " : "") + query;
+  const cleanQuery = combinedQuery.toLowerCase().replace(/[^a-z0-9\s-]/g, " ");
+
+  const stopWords = new Set([
+    "how", "much", "does", "do", "did", "is", "are", "was", "were", "be", "been",
+    "a", "an", "the", "and", "or", "but", "in", "on", "at", "to", "for", "with",
+    "by", "about", "as", "of", "from", "this", "that", "it", "its", "you", "your",
+    "what", "when", "where", "which", "who", "whom", "why", "can", "could", "will",
+    "would", "should", "i", "me", "my", "we", "us", "our", "tell", "show", "give"
+  ]);
+
+  const terms = cleanQuery.split(/\s+/).filter(t => t.length > 1 && !stopWords.has(t));
+
+  // Intent flags
+  const isPricing = /\b(price|pricing|cost|how much|fee|fees|lkr|rate|rates|basic|premium|custom|package|packages|deposit|maintenance)\b/i.test(combinedQuery);
+  const isContact = /\b(contact|whatsapp|phone|call|email|reach|number|instagram|message|talk|address|touch)\b/i.test(combinedQuery);
+  const isTeam = /\b(founder|founders|ceo|coo|team|owner|owners|who runs|who built|abdullah|arshad|umar|hunais|leadership)\b/i.test(combinedQuery);
+  const isPortfolio = /\b(portfolio|work|projects|case study|clients|sip|play|kitchen|hospitality|nature|gym|perfume|salon|mosque|oh donuts)\b/i.test(combinedQuery);
+  const isService = /\b(service|services|web design|development|ui|ux|landing page|redesign|seo|social media|speed|cms|backend)\b/i.test(combinedQuery);
+  const isProcess = /\b(process|steps|stages|timeline|how long|weeks|methodology|workflow|launch)\b/i.test(combinedQuery);
+  const isPolicy = /\b(terms|conditions|privacy|refund|cancellation|revision|revisions|ownership|intellectual property)\b/i.test(combinedQuery);
+
+  const scored = KNOWLEDGE_BASE.map(chunk => {
+    let score = 0;
+    const text = (chunk.content_text || "").toLowerCase();
+    const heading = (chunk.section_heading || "").toLowerCase();
+    const title = (chunk.page_title || "").toLowerCase();
+    const keywords = chunk.relevant_keywords || [];
+
+    // Direct Authoritative Primary Target Boosts
+    if (isPricing && chunk.id === "pricing_packages_core") score += 120;
+    if (isPricing && chunk.id === "pricing_comparison_table") score += 100;
+    if (isContact && chunk.id === "contact_official_details") score += 130;
+    if (isTeam && chunk.id === "about_founders_leadership") score += 130;
+    if (isProcess && chunk.id === "process_7_stages") score += 110;
+    if (isPolicy && (chunk.id === "terms_legal_policies" || chunk.id === "privacy_policy_data")) score += 110;
+    if (isPortfolio && chunk.id === "work_portfolio_case_studies") score += 90;
+    if (isService && chunk.id === "services_web_development_list") score += 90;
+    if (/\bsocial media\b/i.test(combinedQuery) && chunk.id === "services_social_media_handling") score += 120;
+
+    // Exact phrase matching in heading or text
+    if (cleanQuery.length > 5 && heading.includes(cleanQuery)) {
+      score += 45;
+    }
+    if (cleanQuery.length > 8 && text.includes(cleanQuery)) {
+      score += 30;
     }
 
-    // Include the previous user message for follow-up questions
-    const userMessages = history.filter(h => h && h.role === "user");
-    const prevUserMsg = userMessages.length > 1
-        ? (userMessages[userMessages.length - 2]?.parts?.[0]?.text || "")
-        : "";
-    
-    const combinedQuery = (prevUserMsg ? prevUserMsg + " " : "") + query;
-    const cleanQuery = combinedQuery.toLowerCase().replace(/[^a-z0-9\s-]/g, " ");
-    
-    const stopWords = new Set([
-        "how", "much", "does", "do", "did", "is", "are", "was", "were", "be", "been",
-        "a", "an", "the", "and", "or", "but", "in", "on", "at", "to", "for", "with",
-        "by", "about", "as", "of", "from", "this", "that", "it", "its", "you", "your",
-        "what", "when", "where", "which", "who", "whom", "why", "can", "could", "will",
-        "would", "should", "i", "me", "my", "we", "us", "our", "tell", "show", "give"
-    ]);
+    // Meaningful Term matching
+    for (const term of terms) {
+      if (heading.includes(term)) score += 16;
+      if (title.includes(term)) score += 8;
+      if (keywords.includes(term)) score += 12;
 
-    const terms = cleanQuery.split(/\s+/).filter(t => t.length > 1 && !stopWords.has(t));
-
-    // Intent flags
-    const isPricing = /\b(price|pricing|cost|how much|fee|fees|lkr|rate|rates|basic|premium|custom|package|packages|deposit|maintenance)\b/i.test(combinedQuery);
-    const isContact = /\b(contact|whatsapp|phone|call|email|reach|number|instagram|message|talk|address|touch)\b/i.test(combinedQuery);
-    const isTeam = /\b(founder|founders|ceo|coo|team|owner|owners|who runs|who built|abdullah|arshad|umar|hunais|leadership)\b/i.test(combinedQuery);
-    const isPortfolio = /\b(portfolio|work|projects|case study|clients|sip|play|kitchen|hospitality|nature|gym|perfume|salon|mosque|oh donuts)\b/i.test(combinedQuery);
-    const isService = /\b(service|services|web design|development|ui|ux|landing page|redesign|seo|social media|speed|cms|backend)\b/i.test(combinedQuery);
-    const isProcess = /\b(process|steps|stages|timeline|how long|weeks|methodology|workflow|launch)\b/i.test(combinedQuery);
-    const isPolicy = /\b(terms|conditions|privacy|refund|cancellation|revision|revisions|ownership|intellectual property)\b/i.test(combinedQuery);
-
-    const scored = KNOWLEDGE_BASE.map(chunk => {
-        let score = 0;
-        const text = (chunk.content_text || "").toLowerCase();
-        const heading = (chunk.section_heading || "").toLowerCase();
-        const title = (chunk.page_title || "").toLowerCase();
-        const keywords = chunk.relevant_keywords || [];
-
-        // Direct Authoritative Primary Target Boosts
-        if (isPricing && chunk.id === "pricing_packages_core") score += 120;
-        if (isPricing && chunk.id === "pricing_comparison_table") score += 100;
-        if (isContact && chunk.id === "contact_official_details") score += 130;
-        if (isTeam && chunk.id === "about_founders_leadership") score += 130;
-        if (isProcess && chunk.id === "process_7_stages") score += 110;
-        if (isPolicy && (chunk.id === "terms_legal_policies" || chunk.id === "privacy_policy_data")) score += 110;
-        if (isPortfolio && chunk.id === "work_portfolio_case_studies") score += 90;
-        if (isService && chunk.id === "services_web_development_list") score += 90;
-        if (/\bsocial media\b/i.test(combinedQuery) && chunk.id === "services_social_media_handling") score += 120;
-
-        // Exact phrase matching in heading or text
-        if (cleanQuery.length > 5 && heading.includes(cleanQuery)) {
-            score += 45;
-        }
-        if (cleanQuery.length > 8 && text.includes(cleanQuery)) {
-            score += 30;
-        }
-
-        // Meaningful Term matching
-        for (const term of terms) {
-            if (heading.includes(term)) score += 16;
-            if (title.includes(term)) score += 8;
-            if (keywords.includes(term)) score += 12;
-
-            const count = (text.match(new RegExp("\\b" + term + "\\b", "g")) || []).length;
-            if (count > 0) {
-                score += Math.min(Math.log2(count + 1) * 8, 20);
-            }
-        }
-
-        // Category boosts
-        if (isPricing && (chunk.content_type === "pricing" || chunk.content_type === "pricing_comparison")) score += 30;
-        if (isContact && chunk.content_type === "contact") score += 30;
-        if (isTeam && chunk.content_type === "team") score += 30;
-        if (isPortfolio && (chunk.content_type === "portfolio" || chunk.content_type === "case_study")) score += 30;
-        if (isService && chunk.content_type === "service") score += 25;
-        if (isProcess && chunk.content_type === "process") score += 30;
-        if (isPolicy && chunk.content_type === "policy") score += 30;
-
-        // Downweight blog articles when authoritative core page matches
-        if (chunk.content_type === "blog" && (isPricing || isContact || isTeam)) {
-            score -= 20;
-        }
-
-        return { chunk, score };
-    });
-
-    scored.sort((a, b) => b.score - a.score);
-
-    const selected = [];
-    const seenTypes = new Map();
-
-    for (const item of scored) {
-        if (item.score < 14) continue;
-        const count = seenTypes.get(item.chunk.content_type) || 0;
-        if (count < 2 || selected.length < 2) {
-            selected.push(item.chunk);
-            seenTypes.set(item.chunk.content_type, count + 1);
-        }
-        if (selected.length >= maxChunks) break;
+      const count = (text.match(new RegExp("\\b" + term + "\\b", "g")) || []).length;
+      if (count > 0) {
+        score += Math.min(Math.log2(count + 1) * 8, 20);
+      }
     }
 
-    return selected.length > 0 ? selected : [KNOWLEDGE_BASE[0]];
+    // Category boosts
+    if (isPricing && (chunk.content_type === "pricing" || chunk.content_type === "pricing_comparison")) score += 30;
+    if (isContact && chunk.content_type === "contact") score += 30;
+    if (isTeam && chunk.content_type === "team") score += 30;
+    if (isPortfolio && (chunk.content_type === "portfolio" || chunk.content_type === "case_study")) score += 30;
+    if (isService && chunk.content_type === "service") score += 25;
+    if (isProcess && chunk.content_type === "process") score += 30;
+    if (isPolicy && chunk.content_type === "policy") score += 30;
+
+    // Downweight blog articles when authoritative core page matches
+    if (chunk.content_type === "blog" && (isPricing || isContact || isTeam)) {
+      score -= 20;
+    }
+
+    return { chunk, score };
+  });
+
+  scored.sort((a, b) => b.score - a.score);
+
+  const selected = [];
+  const seenTypes = new Map();
+
+  for (const item of scored) {
+    if (item.score < 14) continue;
+    const count = seenTypes.get(item.chunk.content_type) || 0;
+    if (count < 2 || selected.length < 2) {
+      selected.push(item.chunk);
+      seenTypes.set(item.chunk.content_type, count + 1);
+    }
+    if (selected.length >= maxChunks) break;
+  }
+
+  return selected.length > 0 ? selected : [KNOWLEDGE_BASE[0]];
 }
 
 function buildSystemPrompt(retrievedChunks) {
-    const contextText = retrievedChunks.map((c, i) => `
+  const contextText = retrievedChunks.map((c, i) => `
 [DOCUMENT ${i + 1} - ${c.id}]
 Source URL: ${c.page_url}
 Page: ${c.page_title}
@@ -2441,7 +2441,7 @@ Content:
 ${c.content_text}
 `).join("\n---\n");
 
-    return `
+  return `
 You are the official AI Concierge for UCODE (universalcode.site), a premier web design, custom development, and digital agency based in Sri Lanka.
 
 YOUR ROLE & IDENTITY:
@@ -2466,10 +2466,10 @@ CRITICAL ACCURACY & INTEGRITY RULES:
 2. In-Depth Comparisons:
    - When asked to compare packages or services, explain the technical and functional differences (e.g. Basic has no SEO or CMS; Premium includes advanced SEO, WhatsApp integration, product catalogue, and 30-day support).
 3. Linking & Referencing:
-   - Whenever relevant, provide helpful Markdown links to the canonical pages using the URLs in the documents, such as [Pricing Details](https://universalcode.site/pricing.html), [Contact Form](https://universalcode.site/contact.html), [Services](https://universalcode.site/services.html), or [Portfolio](https://universalcode.site/work.html).
+   - Whenever relevant, provide helpful Markdown links to the canonical pages using the URLs in the documents, such as [Pricing Details](https://universalcode.site/pricing/), [Contact Form](https://universalcode.site/contact/), [Services](https://universalcode.site/services/), or [Portfolio](https://universalcode.site/work/).
    - If asked for WhatsApp, provide the link [WhatsApp (+94 76 059 5115)](https://wa.me/94760595115).
 4. Unknown Information:
-   - If a visitor asks about something not confirmed on the website (e.g., native iOS/Android mobile apps, unlisted services, or specific custom pricing), explicitly clarify that this specific detail is not published on the website, and suggest connecting with Abdullah or Umar via WhatsApp (+94 76 059 5115) or the [Project Inquiry Form](https://universalcode.site/contact.html) for a custom estimate.
+   - If a visitor asks about something not confirmed on the website (e.g., native iOS/Android mobile apps, unlisted services, or specific custom pricing), explicitly clarify that this specific detail is not published on the website, and suggest connecting with Abdullah or Umar via WhatsApp (+94 76 059 5115) or the [Project Inquiry Form](https://universalcode.site/contact/) for a custom estimate.
 5. Tone & Communication:
    - Answer the question directly first.
    - Be concise and articulate (typically 2-4 sentences or 2 short paragraphs). Expand with bullet points only when detailed breakdowns or comparisons are requested.
@@ -2481,232 +2481,232 @@ CRITICAL ACCURACY & INTEGRITY RULES:
 }
 
 export default {
-    async fetch(request, env) {
-        // Handle browser CORS preflight requests.
-        if (request.method === "OPTIONS") {
-            return new Response(null, {
-                status: 204,
-                headers: CORS_HEADERS,
-            });
-        }
+  async fetch(request, env) {
+    // Handle browser CORS preflight requests.
+    if (request.method === "OPTIONS") {
+      return new Response(null, {
+        status: 204,
+        headers: CORS_HEADERS,
+      });
+    }
 
-        if (request.method !== "POST") {
-            return new Response("UCODE Official AI Concierge API is live!", {
-                status: 200,
-                headers: CORS_HEADERS,
-            });
-        }
+    if (request.method !== "POST") {
+      return new Response("UCODE Official AI Concierge API is live!", {
+        status: 200,
+        headers: CORS_HEADERS,
+      });
+    }
+
+    try {
+      if (!env.GEMINI_API_KEY) {
+        console.error("GEMINI_API_KEY is missing from environment.");
+        return jsonResponse({
+          error: "The chat service is not configured correctly.",
+        }, 500);
+      }
+
+      let body;
+      try {
+        body = await request.json();
+      } catch {
+        return jsonResponse({
+          error: "Invalid request format. Expected JSON body.",
+        }, 400);
+      }
+
+      const rawHistory = body?.history;
+
+      if (
+        !Array.isArray(rawHistory) ||
+        rawHistory.length === 0 ||
+        !rawHistory.every(
+          (item) =>
+            item &&
+            ["user", "model"].includes(item.role) &&
+            Array.isArray(item.parts) &&
+            item.parts.length > 0 &&
+            item.parts.every(
+              (part) =>
+                part &&
+                typeof part.text === "string"
+            )
+        )
+      ) {
+        return jsonResponse({
+          error: "Invalid conversation history structure.",
+        }, 400);
+      }
+
+      // Sanitize & limit conversation history to prevent memory/context overflow
+      const sanitizedHistory = rawHistory.slice(-10).map(item => ({
+        role: item.role,
+        parts: item.parts.map(p => ({
+          text: p.text.substring(0, 2000)
+        }))
+      }));
+
+      // Extract visitor's latest query
+      const latestUserMessage = sanitizedHistory
+        .filter(m => m.role === "user")
+        .slice(-1)[0]?.parts?.[0]?.text || "";
+
+      // Retrieve the most relevant website knowledge chunks
+      const retrievedChunks = retrieveContext(latestUserMessage, sanitizedHistory, 4);
+
+      // Construct grounded system prompt with retrieved evidence
+      const systemPrompt = buildSystemPrompt(retrievedChunks);
+
+      // Primary Gemini Model (with configurable fallback)
+      const modelName = env.GEMINI_MODEL || "gemini-2.5-flash";
+      const geminiUrl = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelName)}:generateContent`;
+
+      const maxAttempts = 3;
+      let lastStatus = 0;
+      let lastError = "Unknown Gemini API error.";
+
+      for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+        let response;
+        let data;
 
         try {
-            if (!env.GEMINI_API_KEY) {
-                console.error("GEMINI_API_KEY is missing from environment.");
-                return jsonResponse({
-                    error: "The chat service is not configured correctly.",
-                }, 500);
+          response = await fetch(
+            `${geminiUrl}?key=${encodeURIComponent(env.GEMINI_API_KEY)}`,
+            {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/json",
+              },
+              body: JSON.stringify({
+                system_instruction: {
+                  parts: [{ text: systemPrompt }],
+                },
+                contents: sanitizedHistory,
+                generationConfig: {
+                  maxOutputTokens: 750,
+                  temperature: 0.2, // Low temperature for high factual precision
+                },
+              }),
+              signal: AbortSignal.timeout(20000),
             }
+          );
 
-            let body;
-            try {
-                body = await request.json();
-            } catch {
-                return jsonResponse({
-                    error: "Invalid request format. Expected JSON body.",
-                }, 400);
-            }
-
-            const rawHistory = body?.history;
-
-            if (
-                !Array.isArray(rawHistory) ||
-                rawHistory.length === 0 ||
-                !rawHistory.every(
-                    (item) =>
-                        item &&
-                        ["user", "model"].includes(item.role) &&
-                        Array.isArray(item.parts) &&
-                        item.parts.length > 0 &&
-                        item.parts.every(
-                            (part) =>
-                                part &&
-                                typeof part.text === "string"
-                        )
-                )
-            ) {
-                return jsonResponse({
-                    error: "Invalid conversation history structure.",
-                }, 400);
-            }
-
-            // Sanitize & limit conversation history to prevent memory/context overflow
-            const sanitizedHistory = rawHistory.slice(-10).map(item => ({
-                role: item.role,
-                parts: item.parts.map(p => ({
-                    text: p.text.substring(0, 2000)
-                }))
-            }));
-
-            // Extract visitor's latest query
-            const latestUserMessage = sanitizedHistory
-                .filter(m => m.role === "user")
-                .slice(-1)[0]?.parts?.[0]?.text || "";
-
-            // Retrieve the most relevant website knowledge chunks
-            const retrievedChunks = retrieveContext(latestUserMessage, sanitizedHistory, 4);
-
-            // Construct grounded system prompt with retrieved evidence
-            const systemPrompt = buildSystemPrompt(retrievedChunks);
-
-            // Primary Gemini Model (with configurable fallback)
-            const modelName = env.GEMINI_MODEL || "gemini-2.5-flash";
-            const geminiUrl = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelName)}:generateContent`;
-
-            const maxAttempts = 3;
-            let lastStatus = 0;
-            let lastError = "Unknown Gemini API error.";
-
-            for (let attempt = 1; attempt <= maxAttempts; attempt++) {
-                let response;
-                let data;
-
-                try {
-                    response = await fetch(
-                        `${geminiUrl}?key=${encodeURIComponent(env.GEMINI_API_KEY)}`,
-                        {
-                            method: "POST",
-                            headers: {
-                                "Content-Type": "application/json",
-                            },
-                            body: JSON.stringify({
-                                system_instruction: {
-                                    parts: [{ text: systemPrompt }],
-                                },
-                                contents: sanitizedHistory,
-                                generationConfig: {
-                                    maxOutputTokens: 750,
-                                    temperature: 0.2, // Low temperature for high factual precision
-                                },
-                            }),
-                            signal: AbortSignal.timeout(20000),
-                        }
-                    );
-
-                    data = await response.json();
-                } catch (err) {
-                    lastStatus = 0;
-                    lastError = err.message || "Network request failed.";
-
-                    console.error(
-                        `Gemini attempt ${attempt}/${maxAttempts} failed:`,
-                        lastError
-                    );
-
-                    if (attempt < maxAttempts) {
-                        await new Promise((resolve) =>
-                            setTimeout(resolve, 700 * Math.pow(2, attempt - 1))
-                        );
-                        continue;
-                    }
-                    break;
-                }
-
-                if (!response.ok) {
-                    lastStatus = response.status;
-                    lastError = data?.error?.message || "Unknown Gemini API error.";
-
-                    console.error(
-                        "Gemini API error:",
-                        response.status,
-                        lastError
-                    );
-
-                    // If model name is not found (404), attempt fallback to standard flash model
-                    if (response.status === 404 && modelName !== "gemini-2.5-flash" && attempt === 1) {
-                        console.warn("Retrying with fallback gemini-2.5-flash...");
-                        const fallbackUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(env.GEMINI_API_KEY)}`;
-                        try {
-                            const fbRes = await fetch(fallbackUrl, {
-                                method: "POST",
-                                headers: { "Content-Type": "application/json" },
-                                body: JSON.stringify({
-                                    system_instruction: { parts: [{ text: systemPrompt }] },
-                                    contents: sanitizedHistory,
-                                    generationConfig: { maxOutputTokens: 750, temperature: 0.2 }
-                                }),
-                                signal: AbortSignal.timeout(20000)
-                            });
-                            if (fbRes.ok) {
-                                const fbData = await fbRes.json();
-                                const fbReply = fbData?.candidates?.[0]?.content?.parts?.map(p => p.text || "").join("").trim();
-                                if (fbReply) {
-                                    return jsonResponse({ reply: fbReply });
-                                }
-                            }
-                        } catch (e) {
-                            console.error("Fallback attempt failed:", e.message);
-                        }
-                    }
-
-                    // Retry temporary server errors and rate limits.
-                    const retryable = [408, 429, 500, 502, 503, 504].includes(response.status);
-
-                    if (retryable && attempt < maxAttempts) {
-                        const retryAfter = Number(response.headers.get("Retry-After"));
-                        const delay = Number.isFinite(retryAfter) && retryAfter > 0 && retryAfter <= 10
-                            ? retryAfter * 1000
-                            : 700 * Math.pow(2, attempt - 1);
-
-                        await new Promise((resolve) => setTimeout(resolve, delay));
-                        continue;
-                    }
-
-                    if (retryable) {
-                        return jsonResponse({
-                            reply: "I'm having a little trouble responding right now. Please try sending your message again in a moment, or reach out directly to the UCODE team via WhatsApp (+94 76 059 5115).",
-                            temporaryError: true,
-                        });
-                    }
-
-                    return jsonResponse({
-                        error: "Gemini API request failed.",
-                        status: response.status,
-                        details: lastError,
-                    }, 502);
-                }
-
-                const candidate = data?.candidates?.[0];
-                const reply = candidate?.content?.parts
-                    ?.map((part) => part.text || "")
-                    .join("")
-                    .trim();
-
-                if (reply) {
-                    return jsonResponse({ reply });
-                }
-
-                lastStatus = response.status;
-                lastError = candidate?.finishReason || data?.promptFeedback?.blockReason || "Gemini returned no usable text.";
-
-                if (candidate?.finishReason === "SAFETY" || data?.promptFeedback?.blockReason) {
-                    return jsonResponse({
-                        error: "Message could not be processed due to content policies.",
-                        details: lastError,
-                    }, 502);
-                }
-
-                if (attempt < maxAttempts) {
-                    await new Promise((resolve) => setTimeout(resolve, 700 * Math.pow(2, attempt - 1)));
-                }
-            }
-
-            return jsonResponse({
-                reply: "I'm currently unable to retrieve a response. Please try again shortly or contact our team directly at ucodelk26@gmail.com or WhatsApp at +94 76 059 5115.",
-                temporaryError: true,
-            });
+          data = await response.json();
         } catch (err) {
-            console.error("UCODE Worker exception:", err.message);
-            return jsonResponse({
-                error: "Something went wrong while processing your message.",
-            }, 500);
+          lastStatus = 0;
+          lastError = err.message || "Network request failed.";
+
+          console.error(
+            `Gemini attempt ${attempt}/${maxAttempts} failed:`,
+            lastError
+          );
+
+          if (attempt < maxAttempts) {
+            await new Promise((resolve) =>
+              setTimeout(resolve, 700 * Math.pow(2, attempt - 1))
+            );
+            continue;
+          }
+          break;
         }
-    },
+
+        if (!response.ok) {
+          lastStatus = response.status;
+          lastError = data?.error?.message || "Unknown Gemini API error.";
+
+          console.error(
+            "Gemini API error:",
+            response.status,
+            lastError
+          );
+
+          // If model name is not found (404), attempt fallback to standard flash model
+          if (response.status === 404 && modelName !== "gemini-2.5-flash" && attempt === 1) {
+            console.warn("Retrying with fallback gemini-2.5-flash...");
+            const fallbackUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(env.GEMINI_API_KEY)}`;
+            try {
+              const fbRes = await fetch(fallbackUrl, {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({
+                  system_instruction: { parts: [{ text: systemPrompt }] },
+                  contents: sanitizedHistory,
+                  generationConfig: { maxOutputTokens: 750, temperature: 0.2 }
+                }),
+                signal: AbortSignal.timeout(20000)
+              });
+              if (fbRes.ok) {
+                const fbData = await fbRes.json();
+                const fbReply = fbData?.candidates?.[0]?.content?.parts?.map(p => p.text || "").join("").trim();
+                if (fbReply) {
+                  return jsonResponse({ reply: fbReply });
+                }
+              }
+            } catch (e) {
+              console.error("Fallback attempt failed:", e.message);
+            }
+          }
+
+          // Retry temporary server errors and rate limits.
+          const retryable = [408, 429, 500, 502, 503, 504].includes(response.status);
+
+          if (retryable && attempt < maxAttempts) {
+            const retryAfter = Number(response.headers.get("Retry-After"));
+            const delay = Number.isFinite(retryAfter) && retryAfter > 0 && retryAfter <= 10
+              ? retryAfter * 1000
+              : 700 * Math.pow(2, attempt - 1);
+
+            await new Promise((resolve) => setTimeout(resolve, delay));
+            continue;
+          }
+
+          if (retryable) {
+            return jsonResponse({
+              reply: "I'm having a little trouble responding right now. Please try sending your message again in a moment, or reach out directly to the UCODE team via WhatsApp (+94 76 059 5115).",
+              temporaryError: true,
+            });
+          }
+
+          return jsonResponse({
+            error: "Gemini API request failed.",
+            status: response.status,
+            details: lastError,
+          }, 502);
+        }
+
+        const candidate = data?.candidates?.[0];
+        const reply = candidate?.content?.parts
+          ?.map((part) => part.text || "")
+          .join("")
+          .trim();
+
+        if (reply) {
+          return jsonResponse({ reply });
+        }
+
+        lastStatus = response.status;
+        lastError = candidate?.finishReason || data?.promptFeedback?.blockReason || "Gemini returned no usable text.";
+
+        if (candidate?.finishReason === "SAFETY" || data?.promptFeedback?.blockReason) {
+          return jsonResponse({
+            error: "Message could not be processed due to content policies.",
+            details: lastError,
+          }, 502);
+        }
+
+        if (attempt < maxAttempts) {
+          await new Promise((resolve) => setTimeout(resolve, 700 * Math.pow(2, attempt - 1)));
+        }
+      }
+
+      return jsonResponse({
+        reply: "I'm currently unable to retrieve a response. Please try again shortly or contact our team directly at ucodelk26@gmail.com or WhatsApp at +94 76 059 5115.",
+        temporaryError: true,
+      });
+    } catch (err) {
+      console.error("UCODE Worker exception:", err.message);
+      return jsonResponse({
+        error: "Something went wrong while processing your message.",
+      }, 500);
+    }
+  },
 };

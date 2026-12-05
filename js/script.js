@@ -23,16 +23,19 @@ document.querySelectorAll(`[data-nav="${currentPage}"]`).forEach((link) => {
   link.setAttribute("aria-current", "page");
 });
 
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach((entry) => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add("visible");
-      observer.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.16 });
+const revealEls = document.querySelectorAll(".reveal:not(.hero .reveal)");
+if (revealEls.length > 0) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.16 });
 
-document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+  revealEls.forEach((el) => observer.observe(el));
+}
 
 document.querySelectorAll(".faq-button").forEach((button) => {
   button.addEventListener("click", () => {
@@ -48,12 +51,13 @@ document.querySelectorAll(".faq-button").forEach((button) => {
   });
 });
 
-window.addEventListener("scroll", () => {
-  if (!backTop) return;
-  backTop.classList.toggle("show", window.scrollY > 700);
-});
+if (backTop) {
+  window.addEventListener("scroll", () => {
+    backTop.classList.toggle("show", window.scrollY > 700);
+  }, { passive: true });
 
-backTop?.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+  backTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+}
 
 // Intercept form submissions for static preview to avoid HTTP 405 from POST
 document.addEventListener('submit', (e) => {
@@ -214,6 +218,7 @@ document.addEventListener('submit', (e) => {
 
 /* Dynamic Button Radial Ripple Hover Tracker */
 (function initButtonRipples() {
+  if (window.matchMedia && !window.matchMedia('(hover: hover)').matches) return;
   document.querySelectorAll('.btn').forEach((btn) => {
     btn.addEventListener('mousemove', (e) => {
       const rect = btn.getBoundingClientRect();
@@ -229,6 +234,8 @@ document.addEventListener('submit', (e) => {
 /* Automatic Regional Pricing System                                    */
 /* ==================================================================== */
 (function initRegionalPricing() {
+  if (!document.querySelector('[data-base-price], [data-base-maint]')) return;
+
   const regionalPricing = {
     LK: {
       currency: "LKR",
@@ -302,7 +309,7 @@ document.addEventListener('submit', (e) => {
         const data = await res.json();
         const country = (data.country_code || data.country || '').toUpperCase();
         if (country) {
-          try { sessionStorage.setItem('ucode_user_country', country); } catch (e) {}
+          try { sessionStorage.setItem('ucode_user_country', country); } catch (e) { }
           return country;
         }
       }
@@ -319,7 +326,7 @@ document.addEventListener('submit', (e) => {
         const data2 = await res2.json();
         const country2 = (data2.country || '').toUpperCase();
         if (country2) {
-          try { sessionStorage.setItem('ucode_user_country', country2); } catch (e) {}
+          try { sessionStorage.setItem('ucode_user_country', country2); } catch (e) { }
           return country2;
         }
       }
@@ -419,7 +426,7 @@ document.addEventListener('submit', (e) => {
       instagramUrl: null,
       images: [
         {
-          src: './images/ohdonuts.jfif',
+          src: '/images/ohdonuts.jfif',
           caption: 'Oh Donuts Kandy official brand identity and social media presence'
         }
       ]
@@ -432,19 +439,19 @@ document.addEventListener('submit', (e) => {
       instagramUrl: 'https://www.instagram.com/ucodelk/',
       images: [
         {
-          src: './images/ucodeinsta/Frame 54 (1).png',
+          src: '/images/ucodeinsta/Frame 54 (1).png',
           caption: 'Official launch campaign: We are officially live — built to move businesses forward'
         },
         {
-          src: './images/ucodeinsta/Frame 3 (2).png',
+          src: '/images/ucodeinsta/Frame 3 (2).png',
           caption: 'Web systems messaging: We build websites that grow your business'
         },
         {
-          src: './images/ucodeinsta/Frame 158 (3).png',
+          src: '/images/ucodeinsta/Frame 158 (3).png',
           caption: 'Campaign promotional creative: Get your business online starting from LKR 20,000'
         },
         {
-          src: './images/ucodeinsta/Untitled (2).png',
+          src: '/images/ucodeinsta/Untitled (2).png',
           caption: 'Client acquisition showcase: Looking for a website that actually gets you clients?'
         }
       ]

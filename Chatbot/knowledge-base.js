@@ -30,7 +30,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "about_overview",
-    "page_url": "https://universalcode.site/about.html",
+    "page_url": "https://universalcode.site/about",
     "page_title": "About UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "Page Overview & Purpose",
     "content_type": "agency_overview",
@@ -55,7 +55,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "about_founders_leadership",
-    "page_url": "https://universalcode.site/about.html",
+    "page_url": "https://universalcode.site/about",
     "page_title": "About UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "Leadership & Founders",
     "content_type": "team",
@@ -78,7 +78,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "about_philosophy_values",
-    "page_url": "https://universalcode.site/about.html",
+    "page_url": "https://universalcode.site/about",
     "page_title": "About UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "Philosophy & Core Values",
     "content_type": "agency_overview",
@@ -97,7 +97,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "services_overview",
-    "page_url": "https://universalcode.site/services.html",
+    "page_url": "https://universalcode.site/services",
     "page_title": "Web Design, Development & Social Media Services Sri Lanka | UCODE",
     "section_heading": "Page Overview & Purpose",
     "content_type": "agency_overview",
@@ -122,7 +122,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "services_web_development_list",
-    "page_url": "https://universalcode.site/services.html",
+    "page_url": "https://universalcode.site/services",
     "page_title": "Web Design, Development & Social Media Services Sri Lanka | UCODE",
     "section_heading": "Complete Web Design & Development Services",
     "content_type": "service",
@@ -145,7 +145,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "services_social_media_handling",
-    "page_url": "https://universalcode.site/services.html",
+    "page_url": "https://universalcode.site/services",
     "page_title": "Web Design, Development & Social Media Services Sri Lanka | UCODE",
     "section_heading": "Social Media Handling & Creative Brand Management",
     "content_type": "service",
@@ -166,7 +166,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "work_overview",
-    "page_url": "https://universalcode.site/work.html",
+    "page_url": "https://universalcode.site/work",
     "page_title": "Work & Portfolio | Web Design & Development Sri Lanka | UCODE",
     "section_heading": "Page Overview & Purpose",
     "content_type": "agency_overview",
@@ -191,11 +191,11 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "work_portfolio_case_studies",
-    "page_url": "https://universalcode.site/work.html",
+    "page_url": "https://universalcode.site/work",
     "page_title": "Work & Portfolio | Web Design & Development Sri Lanka | UCODE",
     "section_heading": "Client Projects & Case Studies",
     "content_type": "portfolio",
-    "content_text": "UCODE Verified Client Projects & Case Studies:\n1. Sip & Play (sipandplaylk.co):\n   - Industry: Commercial Kitchen Engineering, Hospitality Equipment & B2B Solutions.\n   - Challenge: Required a premium digital presence communicating commercial kitchen engineering expertise, showcasing professional hospitality equipment, highlighting major projects, and generating qualified B2B enquiries from hotels, restaurants, cafés, and industrial foodservice businesses.\n   - Solution: High-performance 36-page digital platform combining industrial aesthetics, responsive interfaces, interactive equipment catalogue, 6 commercial landing pages, 20 SEO engineering and hospitality articles, 80+ researched target keywords, 8 competitors analyzed, and Google Analytics & Search Console integration.\n   - Verified PageSpeed Insights (26 Nov 2026): Desktop 100/100 Performance, 100/100 SEO, 100/100 Best Practices; Mobile 99/100 Performance, 100/100 SEO, 100/100 Best Practices. Full case study at universalcode.site/blog/sip-and-play-case-study.html.\n\n2. Nature's Treasure (naturestreasurelk.com):\n   - Industry: E-commerce, Natural Organic Products & Backend Engineering (Ceylon spices, herbal remedies).\n   - Challenge: Needed a high-speed online storefront backed by robust backend architecture for catalog, inventory, and order management for global buyers.\n   - Solution: Bespoke storefront with smooth product filtering, natural aesthetic, custom backend API, speed optimization, and mobile shopping funnel.\n   - Outcome: Sub-second load times, streamlined global conversions. Full case study at universalcode.site/blog/natures-treasure-case-study.html.\n\n3. UCODE Agency (universalcode.site):\n   - Industry: Digital Agency, Web Systems & Brand Positioning.\n   - Solution: Modern ultra-fast agency portal, bespoke visual hierarchy, dark/light theme toggle, interactive pricing comparison, and conversion inquiry funnels.",
+    "content_text": "UCODE Verified Client Projects & Case Studies:\n1. Sip & Play (sipandplaylk.co):\n   - Industry: Commercial Kitchen Engineering, Hospitality Equipment & B2B Solutions.\n   - Challenge: Required a premium digital presence communicating commercial kitchen engineering expertise, showcasing professional hospitality equipment, highlighting major projects, and generating qualified B2B enquiries from hotels, restaurants, cafés, and industrial foodservice businesses.\n   - Solution: High-performance 36-page digital platform combining industrial aesthetics, responsive interfaces, interactive equipment catalogue, 6 commercial landing pages, 20 SEO engineering and hospitality articles, 80+ researched target keywords, 8 competitors analyzed, and Google Analytics & Search Console integration.\n   - Verified PageSpeed Insights (26 Nov 2026): Desktop 100/100 Performance, 100/100 SEO, 100/100 Best Practices; Mobile 99/100 Performance, 100/100 SEO, 100/100 Best Practices. Full case study at universalcode.site/blog/sip-and-play-case-study.\n\n2. Nature's Treasure (naturestreasurelk.com):\n   - Industry: E-commerce, Natural Organic Products & Backend Engineering (Ceylon spices, herbal remedies).\n   - Challenge: Needed a high-speed online storefront backed by robust backend architecture for catalog, inventory, and order management for global buyers.\n   - Solution: Bespoke storefront with smooth product filtering, natural aesthetic, custom backend API, speed optimization, and mobile shopping funnel.\n   - Outcome: Sub-second load times, streamlined global conversions. Full case study at universalcode.site/blog/natures-treasure-case-study.\n\n3. UCODE Agency (universalcode.site):\n   - Industry: Digital Agency, Web Systems & Brand Positioning.\n   - Solution: Modern ultra-fast agency portal, bespoke visual hierarchy, dark/light theme toggle, interactive pricing comparison, and conversion inquiry funnels.",
     "relevant_keywords": [
       "portfolio",
       "work",
@@ -213,7 +213,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "work_conceptual_sandbox",
-    "page_url": "https://universalcode.site/work.html",
+    "page_url": "https://universalcode.site/work",
     "page_title": "Work & Portfolio | Web Design & Development Sri Lanka | UCODE",
     "section_heading": "Creative Sandbox & Conceptual Prototypes",
     "content_type": "portfolio",
@@ -235,7 +235,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "pricing_overview",
-    "page_url": "https://universalcode.site/pricing.html",
+    "page_url": "https://universalcode.site/pricing",
     "page_title": "Website Design Pricing & Packages Sri Lanka | UCODE",
     "section_heading": "Page Overview & Purpose",
     "content_type": "agency_overview",
@@ -260,7 +260,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "pricing_packages_core",
-    "page_url": "https://universalcode.site/pricing.html",
+    "page_url": "https://universalcode.site/pricing",
     "page_title": "Website Design Pricing & Packages Sri Lanka | UCODE",
     "section_heading": "Website Packages & Exact Prices",
     "content_type": "pricing",
@@ -287,7 +287,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "pricing_comparison_table",
-    "page_url": "https://universalcode.site/pricing.html",
+    "page_url": "https://universalcode.site/pricing",
     "page_title": "Website Design Pricing & Packages Sri Lanka | UCODE",
     "section_heading": "Detailed Package Comparison Table",
     "content_type": "pricing_comparison",
@@ -308,7 +308,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "process_overview",
-    "page_url": "https://universalcode.site/process.html",
+    "page_url": "https://universalcode.site/process",
     "page_title": "Our Web Design & Development Process | UCODE Sri Lanka",
     "section_heading": "Page Overview & Purpose",
     "content_type": "agency_overview",
@@ -333,7 +333,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "process_7_stages",
-    "page_url": "https://universalcode.site/process.html",
+    "page_url": "https://universalcode.site/process",
     "page_title": "Our Web Design & Development Process | UCODE Sri Lanka",
     "section_heading": "UCODE 7-Stage Engineering Methodology",
     "content_type": "process",
@@ -356,7 +356,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "contact_overview",
-    "page_url": "https://universalcode.site/contact.html",
+    "page_url": "https://universalcode.site/contact",
     "page_title": "Contact UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "Page Overview & Purpose",
     "content_type": "agency_overview",
@@ -381,7 +381,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_contact_html_how_long_does_a_website_take_",
-    "page_url": "https://universalcode.site/contact.html",
+    "page_url": "https://universalcode.site/contact",
     "page_title": "Contact UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "FAQ: How long does a website take?",
     "content_type": "faq",
@@ -406,7 +406,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_contact_html_what_technologies_do_you_use_",
-    "page_url": "https://universalcode.site/contact.html",
+    "page_url": "https://universalcode.site/contact",
     "page_title": "Contact UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "FAQ: What technologies do you use?",
     "content_type": "faq",
@@ -431,7 +431,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_contact_html_do_you_provide_hosting_",
-    "page_url": "https://universalcode.site/contact.html",
+    "page_url": "https://universalcode.site/contact",
     "page_title": "Contact UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "FAQ: Do you provide hosting?",
     "content_type": "faq",
@@ -454,7 +454,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_contact_html_can_you_redesign_an_existing_w",
-    "page_url": "https://universalcode.site/contact.html",
+    "page_url": "https://universalcode.site/contact",
     "page_title": "Contact UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "FAQ: Can you redesign an existing website?",
     "content_type": "faq",
@@ -477,7 +477,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_contact_html_will_the_website_be_mobile_res",
-    "page_url": "https://universalcode.site/contact.html",
+    "page_url": "https://universalcode.site/contact",
     "page_title": "Contact UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "FAQ: Will the website be mobile responsive?",
     "content_type": "faq",
@@ -497,7 +497,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_contact_html_do_you_provide_seo_",
-    "page_url": "https://universalcode.site/contact.html",
+    "page_url": "https://universalcode.site/contact",
     "page_title": "Contact UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "FAQ: Do you provide SEO?",
     "content_type": "faq",
@@ -520,7 +520,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_contact_html_can_i_update_the_website_mysel",
-    "page_url": "https://universalcode.site/contact.html",
+    "page_url": "https://universalcode.site/contact",
     "page_title": "Contact UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "FAQ: Can I update the website myself?",
     "content_type": "faq",
@@ -543,7 +543,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_contact_html_do_you_provide_maintenance_",
-    "page_url": "https://universalcode.site/contact.html",
+    "page_url": "https://universalcode.site/contact",
     "page_title": "Contact UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "FAQ: Do you provide maintenance?",
     "content_type": "faq",
@@ -564,7 +564,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_contact_html_how_does_the_payment_process_w",
-    "page_url": "https://universalcode.site/contact.html",
+    "page_url": "https://universalcode.site/contact",
     "page_title": "Contact UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "FAQ: How does the payment process work?",
     "content_type": "faq",
@@ -586,7 +586,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_contact_html_how_many_revisions_are_include",
-    "page_url": "https://universalcode.site/contact.html",
+    "page_url": "https://universalcode.site/contact",
     "page_title": "Contact UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "FAQ: How many revisions are included?",
     "content_type": "faq",
@@ -608,11 +608,11 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "contact_official_details",
-    "page_url": "https://universalcode.site/contact.html",
+    "page_url": "https://universalcode.site/contact",
     "page_title": "Contact UCODE | Web Design & Digital Agency in Sri Lanka",
     "section_heading": "Official Contact Channels & Inquiries",
     "content_type": "contact",
-    "content_text": "UCODE Official Contact Information & Links:\n- Website: https://universalcode.site\n- Direct WhatsApp: +94 76 059 5115 (Clickable link: https://wa.me/94760595115)\n- Official Email: ucodelk26@gmail.com (mailto:ucodelk26@gmail.com)\n- Instagram: https://www.instagram.com/ucodelk/ (@ucodelk)\n- Project Inquiry Form: Available directly on https://universalcode.site/contact.html\n- Leadership: Abdullah Arshad (Co-Founder & CEO) and Umar Hunais (Co-Founder & COO)\n- Typical Initial Response Time: Within 24 hours for project inquiries and scope estimates.",
+    "content_text": "UCODE Official Contact Information & Links:\n- Website: https://universalcode.site\n- Direct WhatsApp: +94 76 059 5115 (Clickable link: https://wa.me/94760595115)\n- Official Email: ucodelk26@gmail.com (mailto:ucodelk26@gmail.com)\n- Instagram: https://www.instagram.com/ucodelk/ (@ucodelk)\n- Project Inquiry Form: Available directly on https://universalcode.site/contact\n- Leadership: Abdullah Arshad (Co-Founder & CEO) and Umar Hunais (Co-Founder & COO)\n- Typical Initial Response Time: Within 24 hours for project inquiries and scope estimates.",
     "relevant_keywords": [
       "contact",
       "whatsapp",
@@ -631,7 +631,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "privacy_overview",
-    "page_url": "https://universalcode.site/privacy.html",
+    "page_url": "https://universalcode.site/privacy",
     "page_title": "Privacy Policy | UCODE Web & Digital Agency",
     "section_heading": "Page Overview & Purpose",
     "content_type": "agency_overview",
@@ -656,7 +656,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "privacy_policy_data",
-    "page_url": "https://universalcode.site/privacy.html",
+    "page_url": "https://universalcode.site/privacy",
     "page_title": "Privacy Policy | UCODE Web & Digital Agency",
     "section_heading": "Privacy Policy & Data Handling",
     "content_type": "policy",
@@ -674,7 +674,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "terms_overview",
-    "page_url": "https://universalcode.site/terms.html",
+    "page_url": "https://universalcode.site/terms",
     "page_title": "Terms & Conditions | UCODE Web & Digital Agency",
     "section_heading": "Page Overview & Purpose",
     "content_type": "agency_overview",
@@ -699,7 +699,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "terms_legal_policies",
-    "page_url": "https://universalcode.site/terms.html",
+    "page_url": "https://universalcode.site/terms",
     "page_title": "Terms & Conditions | UCODE Web & Digital Agency",
     "section_heading": "Terms of Service, Revisions & Payment Terms",
     "content_type": "policy",
@@ -721,7 +721,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "blog_overview",
-    "page_url": "https://universalcode.site/blog.html",
+    "page_url": "https://universalcode.site/blog",
     "page_title": "Web Design, Development & SEO Insights | UCODE Sri Lanka",
     "section_heading": "Page Overview & Purpose",
     "content_type": "agency_overview",
@@ -746,7 +746,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "sip-and-play-case-study_overview",
-    "page_url": "https://universalcode.site/blog/sip-and-play-case-study.html",
+    "page_url": "https://universalcode.site/blog/sip-and-play-case-study",
     "page_title": "Sip & Play Case Study: Commercial Kitchen & B2B Website Development | UCODE",
     "section_heading": "Page Overview & Purpose",
     "content_type": "case_study",
@@ -771,7 +771,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_sip-and-play-case-study_html_what_did_ucode_build_for_sip_p",
-    "page_url": "https://universalcode.site/blog/sip-and-play-case-study.html",
+    "page_url": "https://universalcode.site/blog/sip-and-play-case-study",
     "page_title": "Sip & Play Case Study: Commercial Kitchen & B2B Website Development | UCODE",
     "section_heading": "FAQ: What did UCODE build for Sip & Play?",
     "content_type": "faq",
@@ -796,7 +796,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_sip-and-play-case-study_html_how_did_ucode_approach_technic",
-    "page_url": "https://universalcode.site/blog/sip-and-play-case-study.html",
+    "page_url": "https://universalcode.site/blog/sip-and-play-case-study",
     "page_title": "Sip & Play Case Study: Commercial Kitchen & B2B Website Development | UCODE",
     "section_heading": "FAQ: How did UCODE approach technical SEO and keyword strategy for Sip & Play?",
     "content_type": "faq",
@@ -821,7 +821,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_sip-and-play-case-study_html_what_google_pagespeed_insights",
-    "page_url": "https://universalcode.site/blog/sip-and-play-case-study.html",
+    "page_url": "https://universalcode.site/blog/sip-and-play-case-study",
     "page_title": "Sip & Play Case Study: Commercial Kitchen & B2B Website Development | UCODE",
     "section_heading": "FAQ: What Google PageSpeed Insights scores did the Sip & Play homepage achieve?",
     "content_type": "faq",
@@ -846,7 +846,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_sip-and-play-case-study_html_can_ucode_develop_similar_b2b_",
-    "page_url": "https://universalcode.site/blog/sip-and-play-case-study.html",
+    "page_url": "https://universalcode.site/blog/sip-and-play-case-study",
     "page_title": "Sip & Play Case Study: Commercial Kitchen & B2B Website Development | UCODE",
     "section_heading": "FAQ: Can UCODE develop similar B2B, industrial, and hospitality websites in Sri Lanka?",
     "content_type": "faq",
@@ -871,7 +871,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "sip-and-play-case-study_deep",
-    "page_url": "https://universalcode.site/blog/sip-and-play-case-study.html",
+    "page_url": "https://universalcode.site/blog/sip-and-play-case-study",
     "page_title": "Sip & Play Case Study: Commercial Kitchen & B2B Website Development | UCODE",
     "section_heading": "Article Insights: Sip & Play Case Study: Commercial Kitchen & B2B Website Development | UCODE",
     "content_type": "case_study",
@@ -896,7 +896,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "natures-treasure-case-study_overview",
-    "page_url": "https://universalcode.site/blog/natures-treasure-case-study.html",
+    "page_url": "https://universalcode.site/blog/natures-treasure-case-study",
     "page_title": "Natures Treasure Case Study | UCODE Digital Agency",
     "section_heading": "Page Overview & Purpose",
     "content_type": "case_study",
@@ -921,7 +921,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_natures-treasure-case-study_html_what_did_ucode_do_for_nature_s",
-    "page_url": "https://universalcode.site/blog/natures-treasure-case-study.html",
+    "page_url": "https://universalcode.site/blog/natures-treasure-case-study",
     "page_title": "Nature's Treasure Case Study | UCODE",
     "section_heading": "FAQ: What did UCODE do for Nature's Treasure?",
     "content_type": "faq",
@@ -946,7 +946,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_natures-treasure-case-study_html_why_did_nature_s_treasure_choo",
-    "page_url": "https://universalcode.site/blog/natures-treasure-case-study.html",
+    "page_url": "https://universalcode.site/blog/natures-treasure-case-study",
     "page_title": "Nature's Treasure Case Study | UCODE",
     "section_heading": "FAQ: Why did Nature's Treasure choose custom web development over WordPress or Shopify?",
     "content_type": "faq",
@@ -971,7 +971,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_natures-treasure-case-study_html_how_does_the_custom_roi_calcul",
-    "page_url": "https://universalcode.site/blog/natures-treasure-case-study.html",
+    "page_url": "https://universalcode.site/blog/natures-treasure-case-study",
     "page_title": "Nature's Treasure Case Study | UCODE",
     "section_heading": "FAQ: How does the custom ROI calculator benefit Nature's Treasure investors?",
     "content_type": "faq",
@@ -996,7 +996,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_natures-treasure-case-study_html_can_ucode_build_similar_custom",
-    "page_url": "https://universalcode.site/blog/natures-treasure-case-study.html",
+    "page_url": "https://universalcode.site/blog/natures-treasure-case-study",
     "page_title": "Nature's Treasure Case Study | UCODE",
     "section_heading": "FAQ: Can UCODE build similar custom dashboards for other Sri Lankan businesses?",
     "content_type": "faq",
@@ -1021,7 +1021,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "natures-treasure-case-study_deep",
-    "page_url": "https://universalcode.site/blog/natures-treasure-case-study.html",
+    "page_url": "https://universalcode.site/blog/natures-treasure-case-study",
     "page_title": "Natures Treasure Case Study | UCODE Digital Agency",
     "section_heading": "Article Insights: Natures Treasure Case Study | UCODE Digital Agency",
     "content_type": "case_study",
@@ -1046,7 +1046,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "how-to-choose-a-web-design-agency-sri-lanka_overview",
-    "page_url": "https://universalcode.site/blog/how-to-choose-a-web-design-agency-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/how-to-choose-a-web-design-agency-sri-lanka",
     "page_title": "How to Choose a Web Design Agency in Sri Lanka | UCODE",
     "section_heading": "Page Overview & Purpose",
     "content_type": "blog",
@@ -1071,7 +1071,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_how-to-choose-a-web-design-agency-sri-lanka_html_how_do_i_know_if_a_sri_lankan_",
-    "page_url": "https://universalcode.site/blog/how-to-choose-a-web-design-agency-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/how-to-choose-a-web-design-agency-sri-lanka",
     "page_title": "How to Choose a Web Design Agency in Sri Lanka | UCODE",
     "section_heading": "FAQ: How do I know if a Sri Lankan web design agency builds custom sites or uses pre-built templates?",
     "content_type": "faq",
@@ -1096,7 +1096,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_how-to-choose-a-web-design-agency-sri-lanka_html_what_questions_should_i_ask_be",
-    "page_url": "https://universalcode.site/blog/how-to-choose-a-web-design-agency-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/how-to-choose-a-web-design-agency-sri-lanka",
     "page_title": "How to Choose a Web Design Agency in Sri Lanka | UCODE",
     "section_heading": "FAQ: What questions should I ask before hiring a web development agency in Sri Lanka?",
     "content_type": "faq",
@@ -1121,7 +1121,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_how-to-choose-a-web-design-agency-sri-lanka_html_what_are_the_biggest_red_flags",
-    "page_url": "https://universalcode.site/blog/how-to-choose-a-web-design-agency-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/how-to-choose-a-web-design-agency-sri-lanka",
     "page_title": "How to Choose a Web Design Agency in Sri Lanka | UCODE",
     "section_heading": "FAQ: What are the biggest red flags when hiring a web design company?",
     "content_type": "faq",
@@ -1146,7 +1146,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "how-to-choose-a-web-design-agency-sri-lanka_deep",
-    "page_url": "https://universalcode.site/blog/how-to-choose-a-web-design-agency-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/how-to-choose-a-web-design-agency-sri-lanka",
     "page_title": "How to Choose a Web Design Agency in Sri Lanka | UCODE",
     "section_heading": "Article Insights: How to Choose a Web Design Agency in Sri Lanka | UCODE",
     "content_type": "blog",
@@ -1171,7 +1171,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "website-cost-guide-sri-lanka_overview",
-    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka",
     "page_title": "Website Cost Guide Sri Lanka | How Much Should a Website Cost? | UCODE",
     "section_heading": "Page Overview & Purpose",
     "content_type": "blog",
@@ -1196,7 +1196,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_website-cost-guide-sri-lanka_html_how_much_does_a_website_cost_i",
-    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka",
     "page_title": "Website Cost Guide Sri Lanka | How Much Should a Website Cost? | UCODE",
     "section_heading": "FAQ: How much does a website cost in Sri Lanka?",
     "content_type": "faq",
@@ -1221,7 +1221,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_website-cost-guide-sri-lanka_html_why_do_website_quotes_vary_so_",
-    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka",
     "page_title": "Website Cost Guide Sri Lanka | How Much Should a Website Cost? | UCODE",
     "section_heading": "FAQ: Why do website quotes vary so drastically in Sri Lanka?",
     "content_type": "faq",
@@ -1246,7 +1246,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_website-cost-guide-sri-lanka_html_what_is_the_cheapest_way_to_bu",
-    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka",
     "page_title": "Website Cost Guide Sri Lanka | How Much Should a Website Cost? | UCODE",
     "section_heading": "FAQ: What is the cheapest way to build a business website?",
     "content_type": "faq",
@@ -1271,7 +1271,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_website-cost-guide-sri-lanka_html_how_much_does_an_e_commerce_we",
-    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka",
     "page_title": "Website Cost Guide Sri Lanka | How Much Should a Website Cost? | UCODE",
     "section_heading": "FAQ: How much does an e-commerce website cost in Sri Lanka?",
     "content_type": "faq",
@@ -1296,7 +1296,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_website-cost-guide-sri-lanka_html_are_domain_names_and_web_hosti",
-    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka",
     "page_title": "Website Cost Guide Sri Lanka | How Much Should a Website Cost? | UCODE",
     "section_heading": "FAQ: Are domain names and web hosting included in website packages?",
     "content_type": "faq",
@@ -1321,7 +1321,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_website-cost-guide-sri-lanka_html_how_much_does_website_maintena",
-    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka",
     "page_title": "Website Cost Guide Sri Lanka | How Much Should a Website Cost? | UCODE",
     "section_heading": "FAQ: How much does website maintenance cost after launch?",
     "content_type": "faq",
@@ -1346,7 +1346,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_website-cost-guide-sri-lanka_html_why_are_custom_coded_websites_",
-    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka",
     "page_title": "Website Cost Guide Sri Lanka | How Much Should a Website Cost? | UCODE",
     "section_heading": "FAQ: Why are custom-coded websites more expensive than templates?",
     "content_type": "faq",
@@ -1371,7 +1371,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_website-cost-guide-sri-lanka_html_how_long_does_it_take_to_build",
-    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka",
     "page_title": "Website Cost Guide Sri Lanka | How Much Should a Website Cost? | UCODE",
     "section_heading": "FAQ: How long does it take to build a website in Sri Lanka?",
     "content_type": "faq",
@@ -1396,7 +1396,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "website-cost-guide-sri-lanka_deep",
-    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka.html",
+    "page_url": "https://universalcode.site/blog/website-cost-guide-sri-lanka",
     "page_title": "Website Cost Guide Sri Lanka | How Much Should a Website Cost? | UCODE",
     "section_heading": "Article Insights: Website Cost Guide Sri Lanka | How Much Should a Website Cost? | UCODE",
     "content_type": "blog",
@@ -1421,7 +1421,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "template-vs-custom-website_overview",
-    "page_url": "https://universalcode.site/blog/template-vs-custom-website.html",
+    "page_url": "https://universalcode.site/blog/template-vs-custom-website",
     "page_title": "Template vs Custom Website: Key Differences | UCODE",
     "section_heading": "Page Overview & Purpose",
     "content_type": "blog",
@@ -1446,7 +1446,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_template-vs-custom-website_html_is_a_custom_coded_website_fast",
-    "page_url": "https://universalcode.site/blog/template-vs-custom-website.html",
+    "page_url": "https://universalcode.site/blog/template-vs-custom-website",
     "page_title": "Template vs Custom Website Sri Lanka | UCODE",
     "section_heading": "FAQ: Is a custom-coded website faster than a pre-built template website?",
     "content_type": "faq",
@@ -1471,7 +1471,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_template-vs-custom-website_html_which_option_is_cheaper_long_t",
-    "page_url": "https://universalcode.site/blog/template-vs-custom-website.html",
+    "page_url": "https://universalcode.site/blog/template-vs-custom-website",
     "page_title": "Template vs Custom Website Sri Lanka | UCODE",
     "section_heading": "FAQ: Which option is cheaper long-term: a template or a custom-coded site?",
     "content_type": "faq",
@@ -1496,7 +1496,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_template-vs-custom-website_html_when_should_a_sri_lankan_busin",
-    "page_url": "https://universalcode.site/blog/template-vs-custom-website.html",
+    "page_url": "https://universalcode.site/blog/template-vs-custom-website",
     "page_title": "Template vs Custom Website Sri Lanka | UCODE",
     "section_heading": "FAQ: When should a Sri Lankan business choose custom web development over a template?",
     "content_type": "faq",
@@ -1521,7 +1521,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "template-vs-custom-website_deep",
-    "page_url": "https://universalcode.site/blog/template-vs-custom-website.html",
+    "page_url": "https://universalcode.site/blog/template-vs-custom-website",
     "page_title": "Template vs Custom Website: Key Differences | UCODE",
     "section_heading": "Article Insights: Template vs Custom Website: Key Differences | UCODE",
     "content_type": "blog",
@@ -1546,7 +1546,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "why-your-website-is-slow_overview",
-    "page_url": "https://universalcode.site/blog/why-your-website-is-slow.html",
+    "page_url": "https://universalcode.site/blog/why-your-website-is-slow",
     "page_title": "Why Your Website Is Slow (And How to Fix It) | UCODE",
     "section_heading": "Page Overview & Purpose",
     "content_type": "blog",
@@ -1571,7 +1571,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_why-your-website-is-slow_html_why_is_page_load_speed_so_impo",
-    "page_url": "https://universalcode.site/blog/why-your-website-is-slow.html",
+    "page_url": "https://universalcode.site/blog/why-your-website-is-slow",
     "page_title": "Why Your Website Is Slow and How to Fix It | UCODE",
     "section_heading": "FAQ: Why is page load speed so important for search rankings and sales?",
     "content_type": "faq",
@@ -1596,7 +1596,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_why-your-website-is-slow_html_what_are_the_most_common_techn",
-    "page_url": "https://universalcode.site/blog/why-your-website-is-slow.html",
+    "page_url": "https://universalcode.site/blog/why-your-website-is-slow",
     "page_title": "Why Your Website Is Slow and How to Fix It | UCODE",
     "section_heading": "FAQ: What are the most common technical causes of slow website speed?",
     "content_type": "faq",
@@ -1621,7 +1621,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_why-your-website-is-slow_html_how_does_ucode_optimize_websit",
-    "page_url": "https://universalcode.site/blog/why-your-website-is-slow.html",
+    "page_url": "https://universalcode.site/blog/why-your-website-is-slow",
     "page_title": "Why Your Website Is Slow and How to Fix It | UCODE",
     "section_heading": "FAQ: How does UCODE optimize websites for sub-second page speed?",
     "content_type": "faq",
@@ -1646,7 +1646,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "why-your-website-is-slow_deep",
-    "page_url": "https://universalcode.site/blog/why-your-website-is-slow.html",
+    "page_url": "https://universalcode.site/blog/why-your-website-is-slow",
     "page_title": "Why Your Website Is Slow (And How to Fix It) | UCODE",
     "section_heading": "Article Insights: Why Your Website Is Slow (And How to Fix It) | UCODE",
     "content_type": "blog",
@@ -1671,7 +1671,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "what-is-a-cms_overview",
-    "page_url": "https://universalcode.site/blog/what-is-a-cms.html",
+    "page_url": "https://universalcode.site/blog/what-is-a-cms",
     "page_title": "What Is a CMS & Does Your Business Need One? | UCODE",
     "section_heading": "Page Overview & Purpose",
     "content_type": "blog",
@@ -1696,7 +1696,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_what-is-a-cms_html_what_is_a_content_management_s",
-    "page_url": "https://universalcode.site/blog/what-is-a-cms.html",
+    "page_url": "https://universalcode.site/blog/what-is-a-cms",
     "page_title": "What Is a CMS and Does Your Business Need One? | UCODE",
     "section_heading": "FAQ: What is a Content Management System (CMS)?",
     "content_type": "faq",
@@ -1721,7 +1721,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_what-is-a-cms_html_does_every_small_business_webs",
-    "page_url": "https://universalcode.site/blog/what-is-a-cms.html",
+    "page_url": "https://universalcode.site/blog/what-is-a-cms",
     "page_title": "What Is a CMS and Does Your Business Need One? | UCODE",
     "section_heading": "FAQ: Does every small business website need a CMS?",
     "content_type": "faq",
@@ -1746,7 +1746,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_what-is-a-cms_html_how_does_a_custom_cms_backend_",
-    "page_url": "https://universalcode.site/blog/what-is-a-cms.html",
+    "page_url": "https://universalcode.site/blog/what-is-a-cms",
     "page_title": "What Is a CMS and Does Your Business Need One? | UCODE",
     "section_heading": "FAQ: How does a custom CMS backend differ from WordPress?",
     "content_type": "faq",
@@ -1771,7 +1771,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "what-is-a-cms_deep",
-    "page_url": "https://universalcode.site/blog/what-is-a-cms.html",
+    "page_url": "https://universalcode.site/blog/what-is-a-cms",
     "page_title": "What Is a CMS & Does Your Business Need One? | UCODE",
     "section_heading": "Article Insights: What Is a CMS & Does Your Business Need One? | UCODE",
     "content_type": "blog",
@@ -1796,7 +1796,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "signs-your-website-is-costing-customers_overview",
-    "page_url": "https://universalcode.site/blog/signs-your-website-is-costing-customers.html",
+    "page_url": "https://universalcode.site/blog/signs-your-website-is-costing-customers",
     "page_title": "7 Signs Your Website Is Costing You Customers | UCODE",
     "section_heading": "Page Overview & Purpose",
     "content_type": "blog",
@@ -1821,7 +1821,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_signs-your-website-is-costing-customers_html_how_do_i_know_if_my_business_w",
-    "page_url": "https://universalcode.site/blog/signs-your-website-is-costing-customers.html",
+    "page_url": "https://universalcode.site/blog/signs-your-website-is-costing-customers",
     "page_title": "7 Signs Your Website Is Costing You Customers | UCODE",
     "section_heading": "FAQ: How do I know if my business website is losing potential customers?",
     "content_type": "faq",
@@ -1846,7 +1846,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_signs-your-website-is-costing-customers_html_what_is_the_single_biggest_des",
-    "page_url": "https://universalcode.site/blog/signs-your-website-is-costing-customers.html",
+    "page_url": "https://universalcode.site/blog/signs-your-website-is-costing-customers",
     "page_title": "7 Signs Your Website Is Costing You Customers | UCODE",
     "section_heading": "FAQ: What is the single biggest design flaw that destroys website conversions?",
     "content_type": "faq",
@@ -1871,7 +1871,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_signs-your-website-is-costing-customers_html_how_does_ucode_fix_broken_user",
-    "page_url": "https://universalcode.site/blog/signs-your-website-is-costing-customers.html",
+    "page_url": "https://universalcode.site/blog/signs-your-website-is-costing-customers",
     "page_title": "7 Signs Your Website Is Costing You Customers | UCODE",
     "section_heading": "FAQ: How does UCODE fix broken user experiences on business websites?",
     "content_type": "faq",
@@ -1896,7 +1896,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "signs-your-website-is-costing-customers_deep",
-    "page_url": "https://universalcode.site/blog/signs-your-website-is-costing-customers.html",
+    "page_url": "https://universalcode.site/blog/signs-your-website-is-costing-customers",
     "page_title": "7 Signs Your Website Is Costing You Customers | UCODE",
     "section_heading": "Article Insights: 7 Signs Your Website Is Costing You Customers | UCODE",
     "content_type": "blog",
@@ -1921,7 +1921,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "seo-basics-for-small-business_overview",
-    "page_url": "https://universalcode.site/blog/seo-basics-for-small-business.html",
+    "page_url": "https://universalcode.site/blog/seo-basics-for-small-business",
     "page_title": "SEO Basics for Small Business Owners: What Matters | UCODE",
     "section_heading": "Page Overview & Purpose",
     "content_type": "blog",
@@ -1946,7 +1946,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_seo-basics-for-small-business_html_what_is_the_difference_between",
-    "page_url": "https://universalcode.site/blog/seo-basics-for-small-business.html",
+    "page_url": "https://universalcode.site/blog/seo-basics-for-small-business",
     "page_title": "SEO Basics for Small Business in Sri Lanka | UCODE",
     "section_heading": "FAQ: What is the difference between technical SEO and content SEO?",
     "content_type": "faq",
@@ -1971,7 +1971,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_seo-basics-for-small-business_html_how_long_does_it_take_for_a_ne",
-    "page_url": "https://universalcode.site/blog/seo-basics-for-small-business.html",
+    "page_url": "https://universalcode.site/blog/seo-basics-for-small-business",
     "page_title": "SEO Basics for Small Business in Sri Lanka | UCODE",
     "section_heading": "FAQ: How long does it take for a new website to rank on Google in Sri Lanka?",
     "content_type": "faq",
@@ -1996,7 +1996,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_seo-basics-for-small-business_html_why_are_hand_coded_websites_be",
-    "page_url": "https://universalcode.site/blog/seo-basics-for-small-business.html",
+    "page_url": "https://universalcode.site/blog/seo-basics-for-small-business",
     "page_title": "SEO Basics for Small Business in Sri Lanka | UCODE",
     "section_heading": "FAQ: Why are hand-coded websites better for SEO than WordPress templates?",
     "content_type": "faq",
@@ -2021,7 +2021,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "seo-basics-for-small-business_deep",
-    "page_url": "https://universalcode.site/blog/seo-basics-for-small-business.html",
+    "page_url": "https://universalcode.site/blog/seo-basics-for-small-business",
     "page_title": "SEO Basics for Small Business Owners: What Matters | UCODE",
     "section_heading": "Article Insights: SEO Basics for Small Business Owners: What Matters | UCODE",
     "content_type": "blog",
@@ -2046,7 +2046,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "website-maintenance-after-launch_overview",
-    "page_url": "https://universalcode.site/blog/website-maintenance-after-launch.html",
+    "page_url": "https://universalcode.site/blog/website-maintenance-after-launch",
     "page_title": "Website Maintenance: What Happens After Launch? | UCODE",
     "section_heading": "Page Overview & Purpose",
     "content_type": "blog",
@@ -2071,7 +2071,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_website-maintenance-after-launch_html_why_is_website_maintenance_nec",
-    "page_url": "https://universalcode.site/blog/website-maintenance-after-launch.html",
+    "page_url": "https://universalcode.site/blog/website-maintenance-after-launch",
     "page_title": "Website Maintenance After Launch: What You Need to Know | UCODE",
     "section_heading": "FAQ: Why is website maintenance necessary after a website goes live?",
     "content_type": "faq",
@@ -2096,7 +2096,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_website-maintenance-after-launch_html_how_much_does_ongoing_website_",
-    "page_url": "https://universalcode.site/blog/website-maintenance-after-launch.html",
+    "page_url": "https://universalcode.site/blog/website-maintenance-after-launch",
     "page_title": "Website Maintenance After Launch: What You Need to Know | UCODE",
     "section_heading": "FAQ: How much does ongoing website maintenance cost in Sri Lanka?",
     "content_type": "faq",
@@ -2121,7 +2121,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_website-maintenance-after-launch_html_what_happens_if_a_business_neg",
-    "page_url": "https://universalcode.site/blog/website-maintenance-after-launch.html",
+    "page_url": "https://universalcode.site/blog/website-maintenance-after-launch",
     "page_title": "Website Maintenance After Launch: What You Need to Know | UCODE",
     "section_heading": "FAQ: What happens if a business neglects website maintenance?",
     "content_type": "faq",
@@ -2146,7 +2146,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "website-maintenance-after-launch_deep",
-    "page_url": "https://universalcode.site/blog/website-maintenance-after-launch.html",
+    "page_url": "https://universalcode.site/blog/website-maintenance-after-launch",
     "page_title": "Website Maintenance: What Happens After Launch? | UCODE",
     "section_heading": "Article Insights: Website Maintenance: What Happens After Launch? | UCODE",
     "content_type": "blog",
@@ -2171,7 +2171,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "ecommerce-vs-business-website_overview",
-    "page_url": "https://universalcode.site/blog/ecommerce-vs-business-website.html",
+    "page_url": "https://universalcode.site/blog/ecommerce-vs-business-website",
     "page_title": "E-commerce vs Business Website: Which Do You Need? | UCODE",
     "section_heading": "Page Overview & Purpose",
     "content_type": "blog",
@@ -2196,7 +2196,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_ecommerce-vs-business-website_html_what_is_the_key_difference_bet",
-    "page_url": "https://universalcode.site/blog/ecommerce-vs-business-website.html",
+    "page_url": "https://universalcode.site/blog/ecommerce-vs-business-website",
     "page_title": "E-commerce vs Business Website: Which One Does Your Business Need? | UCODE",
     "section_heading": "FAQ: What is the key difference between a business website and an e-commerce website?",
     "content_type": "faq",
@@ -2221,7 +2221,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_ecommerce-vs-business-website_html_can_a_business_website_also_in",
-    "page_url": "https://universalcode.site/blog/ecommerce-vs-business-website.html",
+    "page_url": "https://universalcode.site/blog/ecommerce-vs-business-website",
     "page_title": "E-commerce vs Business Website: Which One Does Your Business Need? | UCODE",
     "section_heading": "FAQ: Can a business website also include online ordering or product displays?",
     "content_type": "faq",
@@ -2246,7 +2246,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "faq_blog_ecommerce-vs-business-website_html_which_type_of_website_costs_mo",
-    "page_url": "https://universalcode.site/blog/ecommerce-vs-business-website.html",
+    "page_url": "https://universalcode.site/blog/ecommerce-vs-business-website",
     "page_title": "E-commerce vs Business Website: Which One Does Your Business Need? | UCODE",
     "section_heading": "FAQ: Which type of website costs more to build and maintain?",
     "content_type": "faq",
@@ -2271,7 +2271,7 @@ export const KNOWLEDGE_BASE = [
   },
   {
     "id": "ecommerce-vs-business-website_deep",
-    "page_url": "https://universalcode.site/blog/ecommerce-vs-business-website.html",
+    "page_url": "https://universalcode.site/blog/ecommerce-vs-business-website",
     "page_title": "E-commerce vs Business Website: Which Do You Need? | UCODE",
     "section_heading": "Article Insights: E-commerce vs Business Website: Which Do You Need? | UCODE",
     "content_type": "blog",

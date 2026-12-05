@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planning One Website for Multiple Branches in Sri Lanka | UCODE</title>
+  <meta name="description"
+    content="How multi-branch Sri Lankan businesses should structure one website across Colombo, Kandy, Galle, or regional branches—when each branch needs its own page and how to avoid doorway pages.">
+  <link rel="canonical" href="https://universalcode.site/blog/multi-branch-website-planning-sri-lanka/">
+  <meta property="og:title" content="Planning One Website for Multiple Branches in Sri Lanka | UCODE">
+  <meta property="og:description"
+    content="Practical site architecture for Sri Lankan businesses with multiple branches: URL hierarchy, unique branch page content, LocalBusiness schema, and avoiding doorway abuse.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://universalcode.site/blog/multi-branch-website-planning-sri-lanka/">
+  <meta property="og:site_name" content="UCODE">
+  <meta property="og:image" content="https://universalcode.site/images/Landing.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Planning One Website for Multiple Branches in Sri Lanka | UCODE">
+  <meta name="twitter:description"
+    content="When each branch of a Sri Lankan business needs its own website page, what genuinely belongs on it, and how to connect branch pages to Google Business Profiles.">
+  <meta name="twitter:image" content="https://universalcode.site/images/Landing.webp">
+  <script>
+    (function() {
+      var savedTheme = localStorage.getItem('ucode-theme');
+      var systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (savedTheme === 'dark' || (!savedTheme && systemDark)) {
+        document.documentElement.classList.add('dark');
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/responsive.css" media="(max-width: 980px)">
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&family=Space+Grotesk:wght@600;700&display=swap"
+    onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&family=Space+Grotesk:wght@600;700&display=swap">
+  </noscript>
+  <link rel="preload" as="image" href="/images/Landing.webp" fetchpriority="high">
+  <link rel="icon" type="image/png" href="/images/favicon.png">
+  <link rel="apple-touch-icon" href="/images/favicon.png">
+  <script src="/js/script.js" defer></script>
+  <!-- Google tag (gtag.js) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-1Z275WW6NR');
+    window.addEventListener('load', function () {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-1Z275WW6NR';
+      document.head.appendChild(s);
+    });
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://universalcode.site/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://universalcode.site/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Planning One Website for Multiple Branches",
+        "item": "https://universalcode.site/blog/multi-branch-website-planning-sri-lanka/"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Planning One Website for Multiple Branches: When Each Location Needs Its Own Page",
+    "description": "How multi-branch Sri Lankan businesses should structure one website across regional branches—when each branch needs its own page, what belongs on it, and how to avoid doorway pages.",
+    "mainEntityOfPage": "https://universalcode.site/blog/multi-branch-website-planning-sri-lanka/",
+    "image": "https://universalcode.site/images/Landing.webp",
+    "author": {
+      "@type": "Person",
+      "name": "Abdullah Arshad",
+      "jobTitle": "CEO"
+    },
+    "datePublished": "2026-12-05",
+    "dateModified": "2026-12-05",
+    "publisher": {
+      "@type": "Organization",
+      "name": "UCODE",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://universalcode.site/assets/images/ucode-agency-logo.png"
+      }
+    }
+  }
+  </script>
+</head>
+
+<body data-page="blog">
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="/"><img class="brand-logo" src="/assets/images/ucode-agency-logo.png" alt="UCODE Agency logo" decoding="async"></a>
+      <div class="nav-links">
+        <a data-nav="home" href="/">Home</a>
+        <a data-nav="about" href="/about/">About</a>
+        <a data-nav="services" href="/services/">Services</a>
+        <a data-nav="work" href="/work/">Work</a>
+        <a data-nav="blog" href="/blog/">Blog</a>
+        <a data-nav="process" href="/process/">Process</a>
+        <a data-nav="pricing" href="/pricing/">Pricing</a>
+        <a data-nav="contact" href="/contact/">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <a class="btn nav-cta" href="/contact/">Start a Project</a>
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+          <svg class="theme-icon sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="theme-icon moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">Site Architecture &bull; 5 December 2026</span>
+          <h1>Planning One Website for Multiple Branches: When Each Location Needs Its Own Page</h1>
+          <p class="lead">Keep every branch under a single domain, give a branch its own dedicated page when it has real operational differences customers need to verify, and never clone pages just to swap city names.</p>
+          <div class="article-author">
+            <div>
+              <p class="author-name">Written by <strong>Abdullah Arshad</strong>, CEO at UCODE</p>
+              <a href="/blog/" class="author-link">&larr; Back to all insights</a>
+            </div>
+          </div>
+        </div>
+        <div class="editorial-frame reveal">
+          <img src="/images/Landing.webp" alt="Structuring one multi-branch business website cleanly" fetchpriority="high" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft">
+      <div class="container" style="max-width: 900px;">
+        <div class="card reveal" style="padding: 32px;">
+          <span class="pill" style="margin-bottom: 14px;">Core Architectural Rule</span>
+          <h2 style="font-size: 1.65rem; margin-bottom: 14px;">One brand, one domain—separate pages only for real branches</h2>
+          <p style="line-height: 1.75; margin-bottom: 14px;">
+            Building separate websites for Colombo, Kandy, and Galle splits your brand trust, multiplies maintenance cost, and confuses customers who expect one official company site. A single domain with a clean <code>/locations/</code> hub and dedicated pages such as <code>/locations/colombo/</code> or <code>/locations/kandy/</code> consolidates authority while giving each branch its own landing URL for Google Business Profile and local search.
+          </p>
+          <p style="line-height: 1.75;">
+            However, a dedicated page is only justified when a physical branch actually operates there—or offers genuinely distinct staff, hours, services, or directions. Creating twenty near-identical pages for towns where you have no presence crosses into Google's <strong>doorway abuse</strong> spam policy.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width: 900px;">
+        <article class="reveal" style="line-height: 1.8; font-size: 1.05rem;">
+          <span class="eyebrow">Decision Threshold</span>
+          <h2 style="font-size: 2.1rem; margin-top: 8px; margin-bottom: 18px;">One Locations Page vs. Dedicated Branch Pages</h2>
+          <p style="margin-bottom: 20px;">
+            Before commissioning extra templates, ask whether each location genuinely needs its own page right now:
+          </p>
+
+          <div class="comparison-table-wrapper" style="margin: 24px 0 36px;">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>Situation</th>
+                  <th>Recommended Structure</th>
+                  <th>Why It Works</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Two neighbouring outlets sharing one booking line and identical hours/services</td>
+                  <td>Single <code>/locations/</code> or <code>/contact/</code> page with clear address cards</td>
+                  <td>Avoids thin, repetitive pages while keeping both addresses easy to compare on one screen</td>
+                </tr>
+                <tr>
+                  <td>Two or more branches in different towns or districts (e.g., Colombo, Kandy, Negombo)</td>
+                  <td>Hub at <code>/locations/</code> + individual pages like <code>/locations/colombo/</code></td>
+                  <td>Each branch gets its own Google Business Profile landing page, direct phone/WhatsApp link, parking info, and branch-specific <code>LocalBusiness</code> schema</td>
+                </tr>
+                <tr>
+                  <td>Branches with different departments or equipment (e.g., only head office does diagnostics or custom fabrication)</td>
+                  <td>Dedicated branch pages clearly listing available services per branch</td>
+                  <td>Prevents customers from driving to a branch that cannot fulfil their request</td>
+                </tr>
+                <tr>
+                  <td>No physical branch—just towns you deliver to</td>
+                  <td>Do NOT create cloned town pages; explain coverage on core service pages</td>
+                  <td>Stays compliant with Google's spam policies on doorway pages</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <hr style="margin: 44px 0; border: none; border-top: 1px solid var(--line);">
+
+          <span class="eyebrow">Branch Page Blueprint</span>
+          <h2 style="font-size: 2.1rem; margin-top: 8px; margin-bottom: 18px;">What Genuinely Belongs on Each Branch Page</h2>
+          <p style="margin-bottom: 16px;">
+            If you open a branch page and can swap "Kandy" for "Negombo" without changing anything else on the screen, that page is too thin. Every branch page should answer the exact practical questions a visitor heading to that specific location asks:
+          </p>
+          <ul class="check-list" style="margin: 16px 0 24px;">
+            <li><strong>Exact address, landmarks, and parking notes:</strong> Sri Lankan visitors often navigate by landmark ("opposite Peradeniya Road junction, basement parking via rear lane") as much as by street number.</li>
+            <li><strong>Branch-specific phone and WhatsApp contact:</strong> Route calls and WhatsApp messages directly to that branch's front desk instead of forcing customers through a slow central transfer.</li>
+            <li><strong>Accurate opening hours:</strong> Note Saturday/Sunday schedules and whether the branch closes on Poya days or public holidays.</li>
+            <li><strong>Services available at this branch:</strong> List what is performed on-site versus what requires the main facility, linking naturally to your main service pages.</li>
+            <li><strong>Authentic branch photographs &amp; lead staff:</strong> Real exterior photos (so visitors spot the building from the road) and named branch managers or clinicians build immediate trust.</li>
+            <li><strong>Matching <code>LocalBusiness</code> JSON-LD:</strong> Per Google Search Central's structured data guidelines, each branch page should declare its own independent <code>LocalBusiness</code> block whose name, address, telephone, and opening hours match the visible text on that exact page—and match that branch's Google Business Profile.</li>
+          </ul>
+
+          <div style="background: var(--bg-soft); border-left: 4px solid var(--lime); padding: 24px; margin: 32px 0; border-radius: var(--radius);">
+            <span class="pill" style="margin-bottom: 10px;">Hypothetical Worked Example</span>
+            <h3 style="margin: 0 0 12px; font-size: 1.3rem;">A Three-Branch Optical &amp; Eye Care Group</h3>
+            <p style="margin-bottom: 12px;">
+              <em>Scenario (hypothetical):</em> Suppose "Ceylon Vision Opticians" operates three physical branches: Bambalapitiya (Colombo 04), Kandy (Dalada Veediya), and Negombo (Main Street).
+            </p>
+            <ul style="margin: 0; padding-left: 20px; line-height: 1.75; color: var(--muted);">
+              <li><strong>URL structure:</strong> <code>/locations/</code> (directory hub linking to all three), <code>/locations/bambalapitiya/</code>, <code>/locations/kandy/</code>, and <code>/locations/negombo/</code>.</li>
+              <li><strong>What differs genuinely on each page:</strong> Bambalapitiya highlights its on-site lens-edging lab for same-day urgent spectacles and Galle Road parking guidance; Kandy lists its specialist optometrist schedule and access near Kandy City Centre; Negombo highlights Sunday morning hours and coastal frame selection.</li>
+              <li><strong>Google Business Profile alignment:</strong> Each of the three verified Business Profiles sets its Website URL to its own dedicated branch page—not all three pointing blindly to the homepage.</li>
+            </ul>
+          </div>
+
+          <hr style="margin: 44px 0; border: none; border-top: 1px solid var(--line);">
+
+          <span class="eyebrow">Navigation &amp; Growth</span>
+          <h2 style="font-size: 2.1rem; margin-top: 8px; margin-bottom: 18px;">Keeping Navigation Simple as You Add Branches</h2>
+          <p style="margin-bottom: 16px;">
+            Do not clutter your top navigation bar with six separate city names. Keep a single top-level <strong>Locations</strong> (or <strong>Branches</strong>) link leading to your <code>/locations/</code> overview page, and link to individual branch pages from that hub, from your footer, and from relevant service pages using standard HTML links so both visitors and search engines can browse the hierarchy effortlessly.
+          </p>
+          <p>
+            When planning a multi-branch build or restructuring an existing company site, mapping your URL hierarchy before design starts saves expensive rework later. You can review how we plan structured builds on our <a href="/services/#web-development" style="text-decoration: underline;">custom web development page</a> or explore our <a href="/work/" style="text-decoration: underline;">project portfolio</a>.
+          </p>
+
+          <hr style="margin: 44px 0; border: none; border-top: 1px solid var(--line);">
+
+          <span class="eyebrow">Primary References</span>
+          <h2 style="font-size: 1.6rem; margin-top: 8px; margin-bottom: 14px;">Official Documentation Used in This Guide</h2>
+          <ul style="padding-left: 20px; line-height: 1.9; color: var(--muted);">
+            <li><a href="https://developers.google.com/search/docs/essentials/spam-policies#doorways" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">Google Search Central: Spam Policies — Doorway Abuse</a></li>
+            <li><a href="https://developers.google.com/search/docs/appearance/structured-data/local-business" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">Google Search Central: Local Business (LocalBusiness) Structured Data</a></li>
+            <li><a href="https://support.google.com/business/answer/3038177" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">Google Business Profile Help: Guidelines for representing your business on Google</a></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container cta-band reveal">
+        <div>
+          <span class="eyebrow">Multi-Branch Architecture</span>
+          <h2>Planning a website across multiple Sri Lankan branches?</h2>
+          <p>Share your branch count, services per location, and booking flow—UCODE will map a clean, scalable structure.</p>
+        </div>
+        <a class="btn lime" href="/contact/">Start a Conversation</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="logo" href="/"><img class="brand-logo" src="/assets/images/ucode-agency-logo.png" loading="lazy" decoding="async" alt="UCODE Agency logo"></a>
+        <p>Premium website design and development for ambitious businesses.</p>
+      </div>
+      <div>
+        <h3>Pages</h3>
+        <a href="/about/">About</a>
+        <a href="/services/">Services</a>
+        <a href="/work/">Work</a>
+        <a href="/blog/">Blog</a>
+        <a href="/pricing/">Pricing</a>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms &amp; Conditions</a>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <a href="/contact/">Project inquiry</a>
+        <a href="https://universalcode.site">universalcode.site</a>
+        <p><a href="mailto:ucodelk26@gmail.com">ucodelk26@gmail.com</a></p>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <a href="https://www.instagram.com/ucodelk/" target="_blank" rel="noopener">Instagram</a>
+        <a href="#" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://wa.me/94760595115" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>UCODE. All rights reserved.</span>
+      <span>Co-Founders: Abdullah Arshad (CEO) &amp; Umar Hunais (COO).</span>
+    </div>
+  </footer>
+
+  <button class="back-top" type="button" aria-label="Back to top">Top</button>
+</body>
+
+</html>

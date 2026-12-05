@@ -8,29 +8,35 @@ const rootDir = path.resolve(__dirname, '..');
 
 const BASE_URL = 'https://universalcode.site';
 
-// Discovery list of 20 authoritative pages
+// Discovery list of 27 authoritative pages
 const PAGE_SPECS = [
   { file: 'index.html', url: `${BASE_URL}/`, title: 'UCODE | Web Design & Digital Marketing Agency in Sri Lanka', category: 'home' },
-  { file: 'about.html', url: `${BASE_URL}/about.html`, title: 'About UCODE | Web Design & Digital Agency in Sri Lanka', category: 'about' },
-  { file: 'services.html', url: `${BASE_URL}/services.html`, title: 'Web Design, Development & Social Media Services Sri Lanka | UCODE', category: 'services' },
-  { file: 'work.html', url: `${BASE_URL}/work.html`, title: 'Work & Portfolio | Web Design & Development Sri Lanka | UCODE', category: 'work' },
-  { file: 'pricing.html', url: `${BASE_URL}/pricing.html`, title: 'Website Design Pricing & Packages Sri Lanka | UCODE', category: 'pricing' },
-  { file: 'process.html', url: `${BASE_URL}/process.html`, title: 'Our Web Design & Development Process | UCODE Sri Lanka', category: 'process' },
-  { file: 'contact.html', url: `${BASE_URL}/contact.html`, title: 'Contact UCODE | Web Design & Digital Agency in Sri Lanka', category: 'contact' },
-  { file: 'privacy.html', url: `${BASE_URL}/privacy.html`, title: 'Privacy Policy | UCODE', category: 'policy' },
-  { file: 'terms.html', url: `${BASE_URL}/terms.html`, title: 'Terms & Conditions | UCODE Web & Digital Agency', category: 'policy' },
-  { file: 'blog.html', url: `${BASE_URL}/blog.html`, title: 'UCODE Blog & Digital Insights', category: 'blog_index' },
-  { file: 'blog/sip-and-play-case-study.html', url: `${BASE_URL}/blog/sip-and-play-case-study.html`, title: 'Sip & Play Case Study: Commercial Kitchen & B2B Website Development | UCODE', category: 'case_study' },
-  { file: 'blog/natures-treasure-case-study.html', url: `${BASE_URL}/blog/natures-treasure-case-study.html`, title: "Nature's Treasure Case Study | UCODE", category: 'case_study' },
-  { file: 'blog/how-to-choose-a-web-design-agency-sri-lanka.html', url: `${BASE_URL}/blog/how-to-choose-a-web-design-agency-sri-lanka.html`, title: 'How to Choose a Web Design Agency in Sri Lanka | UCODE', category: 'blog' },
-  { file: 'blog/website-cost-guide-sri-lanka.html', url: `${BASE_URL}/blog/website-cost-guide-sri-lanka.html`, title: 'Website Cost Guide Sri Lanka | How Much Should a Website Cost? | UCODE', category: 'blog' },
-  { file: 'blog/template-vs-custom-website.html', url: `${BASE_URL}/blog/template-vs-custom-website.html`, title: 'Template vs Custom Website Sri Lanka | UCODE', category: 'blog' },
-  { file: 'blog/why-your-website-is-slow.html', url: `${BASE_URL}/blog/why-your-website-is-slow.html`, title: 'Why Your Website Is Slow and How to Fix It | UCODE', category: 'blog' },
-  { file: 'blog/what-is-a-cms.html', url: `${BASE_URL}/blog/what-is-a-cms.html`, title: 'What Is a CMS and Does Your Business Need One? | UCODE', category: 'blog' },
-  { file: 'blog/signs-your-website-is-costing-customers.html', url: `${BASE_URL}/blog/signs-your-website-is-costing-customers.html`, title: '7 Signs Your Website Is Costing You Customers | UCODE', category: 'blog' },
-  { file: 'blog/seo-basics-for-small-business.html', url: `${BASE_URL}/blog/seo-basics-for-small-business.html`, title: 'SEO Basics for Small Business in Sri Lanka | UCODE', category: 'blog' },
-  { file: 'blog/website-maintenance-after-launch.html', url: `${BASE_URL}/blog/website-maintenance-after-launch.html`, title: 'Website Maintenance After Launch: What You Need to Know | UCODE', category: 'blog' },
-  { file: 'blog/ecommerce-vs-business-website.html', url: `${BASE_URL}/blog/ecommerce-vs-business-website.html`, title: 'E-commerce vs Business Website: Which One Does Your Business Need? | UCODE', category: 'blog' },
+  { file: 'about/index.html', url: `${BASE_URL}/about/`, title: 'About UCODE | Web Design & Digital Agency in Sri Lanka', category: 'about' },
+  { file: 'services/index.html', url: `${BASE_URL}/services/`, title: 'Web Design, Development & Social Media Services Sri Lanka | UCODE', category: 'services' },
+  { file: 'work/index.html', url: `${BASE_URL}/work/`, title: 'Work & Portfolio | Web Design & Development Sri Lanka | UCODE', category: 'work' },
+  { file: 'pricing/index.html', url: `${BASE_URL}/pricing/`, title: 'Website Design Pricing & Packages Sri Lanka | UCODE', category: 'pricing' },
+  { file: 'process/index.html', url: `${BASE_URL}/process/`, title: 'Our Web Design & Development Process | UCODE Sri Lanka', category: 'process' },
+  { file: 'contact/index.html', url: `${BASE_URL}/contact/`, title: 'Contact UCODE | Web Design & Digital Agency in Sri Lanka', category: 'contact' },
+  { file: 'privacy/index.html', url: `${BASE_URL}/privacy/`, title: 'Privacy Policy | UCODE', category: 'policy' },
+  { file: 'terms/index.html', url: `${BASE_URL}/terms/`, title: 'Terms & Conditions | UCODE Web & Digital Agency', category: 'policy' },
+  { file: 'blog/index.html', url: `${BASE_URL}/blog/`, title: 'UCODE Blog & Digital Insights', category: 'blog_index' },
+  { file: 'blog/google-business-profile-service-area-sri-lanka/index.html', url: `${BASE_URL}/blog/google-business-profile-service-area-sri-lanka/`, title: 'Setting Up a Google Business Profile for a Service-Area Business in Sri Lanka | UCODE', category: 'blog' },
+  { file: 'blog/multi-branch-website-planning-sri-lanka/index.html', url: `${BASE_URL}/blog/multi-branch-website-planning-sri-lanka/`, title: 'Planning One Website for Multiple Branches in Sri Lanka | UCODE', category: 'blog' },
+  { file: 'blog/measure-whatsapp-clicks-and-form-enquiries/index.html', url: `${BASE_URL}/blog/measure-whatsapp-clicks-and-form-enquiries/`, title: 'How to Measure Website Enquiries from WhatsApp Clicks and Contact Forms | UCODE', category: 'blog' },
+  { file: 'blog/website-redesign-seo-migration-guide/index.html', url: `${BASE_URL}/blog/website-redesign-seo-migration-guide/`, title: 'How to Redesign an Established Business Website Without Losing Search Visibility | UCODE', category: 'blog' },
+  { file: 'blog/b2b-product-catalogue-website-sri-lanka/index.html', url: `${BASE_URL}/blog/b2b-product-catalogue-website-sri-lanka/`, title: 'How to Structure a B2B Product Catalogue Website for a Sri Lankan Supplier | UCODE', category: 'blog' },
+  { file: 'blog/local-seo-vs-google-ads-sri-lanka/index.html', url: `${BASE_URL}/blog/local-seo-vs-google-ads-sri-lanka/`, title: 'Local SEO vs Google Ads for a Sri Lankan Service Business | UCODE', category: 'blog' },
+  { file: 'blog/sip-and-play-case-study/index.html', url: `${BASE_URL}/blog/sip-and-play-case-study/`, title: 'Sip & Play Case Study: Commercial Kitchen & B2B Website Development | UCODE', category: 'case_study' },
+  { file: 'blog/natures-treasure-case-study/index.html', url: `${BASE_URL}/blog/natures-treasure-case-study/`, title: "Nature's Treasure Case Study | UCODE", category: 'case_study' },
+  { file: 'blog/how-to-choose-a-web-design-agency-sri-lanka/index.html', url: `${BASE_URL}/blog/how-to-choose-a-web-design-agency-sri-lanka/`, title: 'How to Choose a Web Design Agency in Sri Lanka | UCODE', category: 'blog' },
+  { file: 'blog/website-cost-guide-sri-lanka/index.html', url: `${BASE_URL}/blog/website-cost-guide-sri-lanka/`, title: 'Website Cost Guide Sri Lanka | How Much Should a Website Cost? | UCODE', category: 'blog' },
+  { file: 'blog/template-vs-custom-website/index.html', url: `${BASE_URL}/blog/template-vs-custom-website/`, title: 'Template vs Custom Website Sri Lanka | UCODE', category: 'blog' },
+  { file: 'blog/why-your-website-is-slow/index.html', url: `${BASE_URL}/blog/why-your-website-is-slow/`, title: 'Why Your Website Is Slow and How to Fix It | UCODE', category: 'blog' },
+  { file: 'blog/what-is-a-cms/index.html', url: `${BASE_URL}/blog/what-is-a-cms/`, title: 'What Is a CMS and Does Your Business Need One? | UCODE', category: 'blog' },
+  { file: 'blog/signs-your-website-is-costing-customers/index.html', url: `${BASE_URL}/blog/signs-your-website-is-costing-customers/`, title: '7 Signs Your Website Is Costing You Customers | UCODE', category: 'blog' },
+  { file: 'blog/seo-basics-for-small-business/index.html', url: `${BASE_URL}/blog/seo-basics-for-small-business/`, title: 'SEO Basics for Small Business in Sri Lanka | UCODE', category: 'blog' },
+  { file: 'blog/website-maintenance-after-launch/index.html', url: `${BASE_URL}/blog/website-maintenance-after-launch/`, title: 'Website Maintenance After Launch: What You Need to Know | UCODE', category: 'blog' },
+  { file: 'blog/ecommerce-vs-business-website/index.html', url: `${BASE_URL}/blog/ecommerce-vs-business-website/`, title: 'E-commerce vs Business Website: Which One Does Your Business Need? | UCODE', category: 'blog' },
 ];
 
 function cleanHtmlText(html) {
@@ -56,7 +62,7 @@ function cleanHtmlText(html) {
 function extractMeta(content) {
   const titleMatch = content.match(/<title>([^<]+)<\/title>/i);
   const descMatch = content.match(/<meta\s+name=["']description["']\s+content=["']([^"']+)["']/i) ||
-                    content.match(/<meta\s+content=["']([^"']+)["']\s+name=["']description["']/i);
+    content.match(/<meta\s+content=["']([^"']+)["']\s+name=["']description["']/i);
   return {
     title: titleMatch ? cleanHtmlText(titleMatch[1]) : '',
     description: descMatch ? cleanHtmlText(descMatch[1]) : ''
@@ -331,13 +337,13 @@ Featured Social Media Work:
    - Industry: Commercial Kitchen Engineering, Hospitality Equipment & B2B Solutions.
    - Challenge: Required a premium digital presence communicating commercial kitchen engineering expertise, showcasing professional hospitality equipment, highlighting major projects, and generating qualified B2B enquiries from hotels, restaurants, cafés, and industrial foodservice businesses.
    - Solution: High-performance 36-page digital platform combining industrial aesthetics, responsive interfaces, interactive equipment catalogue, 6 commercial landing pages, 20 SEO engineering and hospitality articles, 80+ researched target keywords, 8 competitors analyzed, and Google Analytics & Search Console integration.
-   - Verified PageSpeed Insights (26 Nov 2026): Desktop 100/100 Performance, 100/100 SEO, 100/100 Best Practices; Mobile 99/100 Performance, 100/100 SEO, 100/100 Best Practices. Full case study at universalcode.site/blog/sip-and-play-case-study.html.
+   - Verified PageSpeed Insights (26 Nov 2026): Desktop 100/100 Performance, 100/100 SEO, 100/100 Best Practices; Mobile 99/100 Performance, 100/100 SEO, 100/100 Best Practices. Full case study at universalcode.site/blog/sip-and-play-case-study.
 
 2. Nature's Treasure (naturestreasurelk.com):
    - Industry: E-commerce, Natural Organic Products & Backend Engineering (Ceylon spices, herbal remedies).
    - Challenge: Needed a high-speed online storefront backed by robust backend architecture for catalog, inventory, and order management for global buyers.
    - Solution: Bespoke storefront with smooth product filtering, natural aesthetic, custom backend API, speed optimization, and mobile shopping funnel.
-   - Outcome: Sub-second load times, streamlined global conversions. Full case study at universalcode.site/blog/natures-treasure-case-study.html.
+   - Outcome: Sub-second load times, streamlined global conversions. Full case study at universalcode.site/blog/natures-treasure-case-study.
 
 3. UCODE Agency (universalcode.site):
    - Industry: Digital Agency, Web Systems & Brand Positioning.
@@ -392,7 +398,7 @@ Stage 07: Support - Ongoing refinement, minor content updates, security checks, 
 - Direct WhatsApp: +94 76 059 5115 (Clickable link: https://wa.me/94760595115)
 - Official Email: ucodelk26@gmail.com (mailto:ucodelk26@gmail.com)
 - Instagram: https://www.instagram.com/ucodelk/ (@ucodelk)
-- Project Inquiry Form: Available directly on https://universalcode.site/contact.html
+- Project Inquiry Form: Available directly on https://universalcode.site/contact
 - Leadership: Abdullah Arshad (Co-Founder & CEO) and Umar Hunais (Co-Founder & COO)
 - Typical Initial Response Time: Within 24 hours for project inquiries and scope estimates.`,
         relevant_keywords: ['contact', 'whatsapp', 'phone', 'number', 'email', 'reach', 'instagram', 'address', 'message', 'inquiry', 'quote', 'talk', '+94760595115']
@@ -439,7 +445,7 @@ Stage 07: Support - Ongoing refinement, minor content updates, security checks, 
     if (spec.file.startsWith('blog/')) {
       const articleMatch = html.match(/<article[\s\S]*?<\/article>/i) || html.match(/<main[\s\S]*?<\/main>/i);
       const articleText = articleMatch ? cleanHtmlText(articleMatch[0]) : '';
-      
+
       // Store comprehensive blog chunk
       chunks.push({
         id: `${path.basename(spec.file, '.html')}_deep`,

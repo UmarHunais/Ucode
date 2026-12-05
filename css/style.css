@@ -400,6 +400,7 @@ html.dark .moon-icon {
 .marquee-track {
   display: flex;
   width: max-content;
+  will-change: transform;
   animation: scrollText 26s linear infinite;
 }
 .marquee span {
@@ -943,8 +944,17 @@ html.dark textarea:focus {
   font-size: .9rem;
 }
 
+@keyframes heroReveal {
+  from { opacity: 0.01; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
 .reveal { opacity: 0; transform: translateY(18px); transition: opacity .5s ease, transform .5s ease; }
 .reveal.visible { opacity: 1; transform: translateY(0); }
+.hero .reveal {
+  opacity: 1;
+  transform: none;
+  animation: heroReveal .5s ease both;
+}
 .back-top {
   position: fixed;
   right: 20px;
